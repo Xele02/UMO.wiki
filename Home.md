@@ -8,4 +8,4 @@
 # Analyze of game data
 
 * Code
-* [File structure](File-structure)
+* [Files structure](Files-structure)
