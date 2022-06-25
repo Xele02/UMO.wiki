@@ -124,7 +124,7 @@ If you are here, everyting is ready.
 
 # Getting the datas.
 
-* Download the python script here : XXX
+* Download the python script here : [dump_server_response.py](https://github.com/Xele02/UMO/blob/6969955bebc24048a3767f35689d7f70a95355a2/Tools/dump_server_response.py)
 * Put it in a directory where write is allowed.
 * Be sure that frida-server is running (see Frida install)
 * Run the script with the command `python dump_server_response.py`
