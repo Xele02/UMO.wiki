@@ -17,6 +17,9 @@ C:\>python --version
 Python 3.7.2
 ```
 
+Additional module to install : 
+pyjwt : `python -m pip install pyjwt`
+
 ## Frida
 
 Open command line and type : `python -m pip install frida`. It should start to download the package and install frida. To verify install, type `frida --version`
@@ -117,4 +120,49 @@ C:\Windows\system32>frida -U --no-pause -f com.dena.a12024374
 Spawned `com.dena.a12024374`. Resuming main thread!
 ```
 
-If you are here, everyting is ready. Next step will come later.
+If you are here, everyting is ready.
+
+# Getting the datas.
+
+* Download the python script here : XXX
+* Put it in a directory where write is allowed.
+* Be sure that frida-server is running (see Frida install)
+* Run the script with the command `python dump_server_response.py`
+  * Enter the path to adb or nox_adb exe. This will be used by the script to get files.
+  * Enter the path where to put the files. By default it will be in a utamacross_dump directory where you run the script. In this directory the game will create another directory with the current date, so next run don't overwrite previous run.
+* The script will then start the game and write some execution info of request catched :
+```
+Z:\Project\AndroidGLDump>python dump_server_response.py
+Enter Adb/Nox_adb path to automatically download datas : (ie : c:/Nox/bin/nox_adb.exe) : D:\NoxVM\Nox\bin\nox_adb.exe
+Enter output path (default : utamacross_dump) :
+Create output directory utamacross_dump/1656166498115
+Game will start. Once done, close it to download datas
+il2cpp loaded
+[+] BaseAddr of libil2cpp.so: 0x8000000
+[+] Address in memory: 0xae6b344
+GET https://sakasho.sp.mbga.jp/v1/birthday/age_families_policy?_reqid=17362
+[+] BaseAddr of libsakasho.so: 0x6e00000
+[+] Address in memory: 0x6e59481
+GET https://sakasho.sp.mbga.jp/v1/status?_reqid=17362
+[100%] /storage/emulated/0/Android/data/com.dena.a12024374/files/httprequest_0_97.in
+request not decrypted, requeue 1656166504910_GET_httpssakashospmbgajpv1birthdayage_families_policy_.in
+POST https://sakasho.sp.mbga.jp/v3/token/session?_reqid=17362
+[100%] /storage/emulated/0/Android/data/com.dena.a12024374/files/httprequest_1_63.in
+request not decrypted, requeue 1656166505011_GET_httpssakashospmbgajpv1status_reqid17362.in
+POST https://sakasho.sp.mbga.jp/v3/token/session?_reqid=17362
+[100%] /storage/emulated/0/Android/data/com.dena.a12024374/files/httprequest_2_87.in
+```
+
+* Once you are in the game, you should have a big file in the output directory named XXXXXXXXX_GET_httpssakashospmbgajpv1playerbasecommonpublic_statu.in.json . This is the player account data.
+* Close the game. The script will then download the local save datas (Options, etc...)
+```
+Start copying local save files
+/storage/emulated/0/Android/data/com.dena.a12024374/files/...les pulled. 0 files skipped. 0.0 MB/s (96 bytes in 0.052s)
+adb: error: remote object '/storage/emulated/0/Android/data/com.dena.a12024374/files/50' does not exist
+/storage/emulated/0/Android/data/com.dena.a12024374/files/... pulled. 0 files skipped. 0.2 MB/s (10674 bytes in 0.050s)
+/storage/emulated/0/Android/data/com.dena.a12024374/files/...ulled. 0 files skipped. 7.0 MB/s (1965239 bytes in 0.269s)
+/storage/emulated/0/Android/data/com.dena.a12024374/files/... pulled. 0 files skipped. 0.1 MB/s (11343 bytes in 0.115s)
+/storage/emulated/0/Android/data/com.dena.a12024374/files/...pulled. 0 files skipped. 2.9 MB/s (350719 bytes in 0.115s)
+Done, hit CTRL-C to exit
+```
+* Close the script with CTRL-C.
