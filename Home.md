@@ -9,3 +9,7 @@
 
 * Code
 * [Files structure](Files-structure)
+
+# How To
+
+* [Dump exchange with server](Dump-server-exchange)
