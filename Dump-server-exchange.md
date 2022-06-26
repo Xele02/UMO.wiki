@@ -22,7 +22,13 @@ pyjwt : `python -m pip install pyjwt`
 
 ## Frida
 
-Open command line and type : `python -m pip install frida` and `python -m pip install frida-tools`. It should start to download the package and install frida. To verify install, type `frida --version`
+Open command line and type : 
+```
+python -m pip install frida
+python -m pip install frida-tools
+```
+
+It should start to download the package and install frida. To verify install, type `frida --version`
 ```
 C:\>frida --version
 15.1.17
