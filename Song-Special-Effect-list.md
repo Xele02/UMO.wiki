@@ -12,6 +12,8 @@ Types are :
 
 Group : TODO explanation.
 
+Values of 0 are ignored. Negative value for costume or diva means it's all divas/costume except this one
+
 * [Songs 1 to 20](Song-Special-Effect-list-1_20)
 * [Songs 21 to 40](Song-Special-Effect-list-21_40)
 * [Songs 41 to 60](Song-Special-Effect-list-41_60)
