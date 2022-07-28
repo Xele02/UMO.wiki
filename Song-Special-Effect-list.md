@@ -12,11 +12,11 @@ Types are :
 
 Group : TODO explanation.
 
-[Songs 1 to 20](Song-Special-Effect-list-1_20)
-[Songs 21 to 40](Song-Special-Effect-list-21_40)
-[Songs 41 to 60](Song-Special-Effect-list-41_60)
-[Songs 61 to 80](Song-Special-Effect-list-61_80)
-[Songs 81 to 100](Song-Special-Effect-list-81_100)
-[Songs 101 to 120](Song-Special-Effect-list-101_120)
-[Songs 121 to 140](Song-Special-Effect-list-121_140)
-[Songs 141 to 999](Song-Special-Effect-list-141_999)
+* [Songs 1 to 20](Song-Specia* l-Effect-list-1_20)
+* [Songs 21 to 40](Song-Special-Effect-list-21_40)
+* [Songs 41 to 60](Song-Special-Effect-list-41_60)
+* [Songs 61 to 80](Song-Special-Effect-list-61_80)
+* [Songs 81 to 100](Song-Special-Effect-list-81_100)
+* [Songs 101 to 120](Song-Special-Effect-list-101_120)
+* [Songs 121 to 140](Song-Special-Effect-list-121_140)
+* [Songs 141 to 999](Song-Special-Effect-list-141_999)
