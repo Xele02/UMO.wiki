@@ -1,5 +1,5 @@
 List of Diva, Costume, Valkyrie and Pilot to use to enable special effect on the song. Position refer to the position of the diva in the group. Positions in diva selection menu are 4 2 1 3 5.
-
+sd# 
 Types are :
 * MikeReplace : Replace the mike
 * StageLighting : Replace or add lights on the stage
@@ -12,21 +12,31 @@ Types are :
 
 Group : TODO explanation.
 
+# 天使の絵の具
 |Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
 |---|---|---|---|---|---|---|---|---|---|
 |0001|StageLighting|0|9|0|0|0|0|0||
 |0001|StageLighting|1|0|0|0|0|0|0||
 |0001|VoiceChanger|0|10|0|0|0|0|0||
+# 天使の絵の具 (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0001_2|DivaClip|0|1|0|0|0|1|1|0
 |0001_2|DivaClip|1|3|0|0|0|2|2|0
 |0001_2|DivaPrefab|0|1|0|0|0|1|0|0
 |0001_2|DivaPrefab|0|3|0|0|0|2|0|0
+# PLANET DANCE
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0002|StageLighting|0|9|0|0|0|0|0||
 |0002|StageLighting|1|0|0|0|0|0|0||
 |0002|StagePrefab|0|8|4|0|0|0|0||
 |0002|StagePrefab|1|9|2|0|0|0|0||
 |0002|StagePrefab|2|9|0|0|0|0|0||
 |0002|StagePrefab|3|0|0|0|0|0|0||
+# PLANET DANCE (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0002_2|StageLighting|0|9|7|0|0|0|0|0
 |0002_2|StageLighting|1|8|9|0|0|0|0|0
 |0002_2|StageLighting|2|9|0|0|0|0|0|0
@@ -58,10 +68,19 @@ Group : TODO explanation.
 |0002_2|DivaPrefab|1|9|0|0|0|1|0/3|0
 |0002_2|StageChanger|0|9|7|0|0|0|0|0
 |0002_2|StageChanger|0|8|9|0|0|0|0/1|0
+# MY SOUL FOR YOU
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0003|StageLighting|0|0|0|0|0|0|0||
 |0003|StagePrefab|0|9|0|0|0|0|0||
+# MY SOUL FOR YOU (3 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0003_3|StageLighting|0|9|0|0|0|0|0|0
 |0003_3|StageLighting|1|-9|0|0|0|0|0|0
+# 星間飛行
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0004|StageLighting|0|6|6|0|0|0|0||
 |0004|StageLighting|1|0|0|0|0|0|0||
 |0004|CameraClip|0|6|6|0|0|0|0||
@@ -79,23 +98,35 @@ Group : TODO explanation.
 |0004|DivaPrefab|0|6|6|0|0|0|0||
 |0004|DivaPrefab|1|9|0|0|0|0|0||
 |0004|VoiceChanger|0|6|2|0|0|0|0||
+# 星間飛行 (3 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0004_3|StageLighting|0|9|0|0|0|0|0|0
 |0004_3|StageLighting|1|-9|0|0|0|0|0|0
 |0004_3|DivaClip|0|1|0|0|0|1|0|0
 |0004_3|DivaClip|1|3|0|0|0|2|1|0
 |0004_3|DivaClip|2|2|0|0|0|3|2|0
+# 私の彼はパイロット
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0005|StageLighting|0|9|0|0|0|0|0||
 |0005|StageLighting|1|0|0|0|0|0|0||
 |0005|StagePrefab|0|9|0|0|0|0|0||
 |0005|DivaPrefab|0|6|2|0|0|0|0||
 |0005|DivaPrefab|1|9|0|0|0|0|0||
 |0005|StageChanger|0|9|0|0|0|0|0||
+# 私の彼はパイロット (3 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0005_3|CameraClip|0|1|0|0|0|1|0|0
 |0005_3|CameraClip|1|3|0|0|0|2|1|0
 |0005_3|CameraClip|2|2|0|0|0|3|2|0
 |0005_3|DivaClip|0|1|0|0|0|1|0|0
 |0005_3|DivaClip|1|3|0|0|0|2|1|0
 |0005_3|DivaClip|2|2|0|0|0|3|2|0
+# ニンジーン Loves you yeah!
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0006|StageLighting|0|6|5|0|0|0|0||
 |0006|StageLighting|1|0|0|0|0|0|0||
 |0006|StagePrefab|0|6|5|0|0|0|0||
@@ -104,6 +135,9 @@ Group : TODO explanation.
 |0006|DivaPrefab|0|6|5|0|0|0|0||
 |0006|DivaPrefab|1|9|0|0|0|0|0||
 |0006|StageChanger|0|6|5|0|0|0|0||
+# ニンジーン Loves you yeah! (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0006_2|StageLighting|0|9|0|0|0|0|0|0
 |0006_2|StageLighting|1|6|22|0|0|1|0|0
 |0006_2|StageLighting|1|-9|0|0|0|2|0|0
@@ -137,9 +171,15 @@ Group : TODO explanation.
 |0006_2|StageChanger|0|-9|0|0|0|2|0|0
 |0006_2|StageChanger|0|7|24|0|0|2|0/1|0
 |0006_2|StageChanger|0|-9|0|0|0|1|0/1|0
+# ニンジーン Loves you yeah! (3 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0006_3|DivaPrefab|0|0|0|0|0|1|0|0
 |0006_3|DivaPrefab|1|0|0|0|0|2|1|0
 |0006_3|DivaPrefab|2|0|0|0|0|3|2|0
+# 射手座☆午後九時Don't be late
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0007|StageLighting|0|7|26|0|0|0|0||
 |0007|StageLighting|1|9|0|0|0|0|0||
 |0007|StageLighting|2|0|0|0|0|0|0||
@@ -153,31 +193,52 @@ Group : TODO explanation.
 |0007|DivaPrefab|0|9|0|0|0|0|0||
 |0007|VoiceChanger|0|7|2|0|0|0|0||
 |0007|StageChanger|0|7|26|0|0|0|0||
+# ダイアモンド クレバス
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0008|StageLighting|0|7|29|0|0|0|0||
 |0008|StageLighting|1|0|0|0|0|0|0||
 |0008|CameraClip|0|7|29|0|0|0|0||
 |0008|DivaClip|0|7|29|0|0|0|0||
 |0008|StagePrefab|0|7|29|0|0|0|0||
+# ダイアモンド クレバス (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0008_2|MikeReplace|0|7|2|||||
 |0008_2|VoiceChanger|0|7|2|0|0|1|0|0
 |0008_2|StageChanger|0|7|2|0|0|0|0|0
+# What 'bout my star?
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0009|StageLighting|0|9|0|0|0|0|0||
 |0009|StageLighting|1|7|16|0|0|0|0||
 |0009|StageLighting|2|0|0|0|0|0|0||
 |0009|StagePrefab|0|7|16|0|0|0|0||
 |0009|DivaPrefab|0|9|0|0|0|0|0||
 |0009|StageChanger|0|7|16|0|0|0|0||
+# インフィニティ
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0010|StageLighting|0|9|0|0|0|0|0||
 |0010|StageLighting|1|0|0|0|0|0|0||
 |0010|StagePrefab|0|7|0|0|0|0|0||
+# 愛・おぼえていますか
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0011|StageLighting|0|10|1|0|0|0|0||
 |0011|StageLighting|1|9|0|0|0|0|0||
 |0011|StageLighting|2|0|0|0|0|0|0||
 |0011|StagePrefab|0|10|1|0|0|0|0||
 |0011|DivaPrefab|0|9|0|0|0|0|0||
+# 小白竜
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0012|StageLighting|0|9|0|0|0|0|0||
 |0012|StageLighting|1|0|0|0|0|0|0||
 |0012|StagePrefab|0|9|0|0|0|0|0||
+# 小白竜 (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0012_2|StageLighting|0|9|0|0|0|0|0|0
 |0012_2|StageLighting|1|10|28|0|0|1|0|0
 |0012_2|StageLighting|2|6|43|0|0|1|0|0
@@ -205,21 +266,36 @@ Group : TODO explanation.
 |0012_2|DivaPrefab|5|0|0|0|0|2|1|0
 |0012_2|DivaPrefab|5|0|0|0|0|0|1|0
 |0012_2|StageChanger|0|0|0|0|0|0|0|0
+# Welcome To My FanClub's Night!
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0013|StageLighting|0|7|0|0|0|0|0||
 |0013|StageLighting|1|9|0|0|0|0|0||
 |0013|StageLighting|2|0|0|0|0|0|0||
 |0013|CameraClip|0|7|0|0|0|0|0||
 |0013|DivaClip|0|7|0|0|0|0|0||
 |0013|StagePrefab|0|7|0|0|0|0|0||
+# TRY AGAIN
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0014|StageLighting|0|9|0|0|0|0|0||
 |0014|StageLighting|1|0|0|0|0|0|0||
 |0014|VoiceChanger|0|9|0|0|0|0|0||
+# ユニバーサル・バニー
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0015|StageLighting|0|9|0|0|0|0|0||
 |0015|StageLighting|1|0|0|0|0|0|0||
 |0015|DivaPrefab|0|9|0|0|0|0|0||
+# トライアングラー（fight on stage）
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0016|StageLighting|0|9|0|0|0|0|0||
 |0016|StageLighting|1|0|0|0|0|0|0||
 |0016|DivaPrefab|0|9|0|0|0|0|0||
+# トライアングラー（fight on stage） (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0016_2|StageLighting|0|9|0|0|0|0|0|0
 |0016_2|StageLighting|1|0|0|0|0|0|0|0
 |0016_2|CameraClip|0|6|12|0|0|1|0|0
@@ -240,6 +316,9 @@ Group : TODO explanation.
 |0016_2|StagePrefab|4|-9|0|0|0|0|2|0
 |0016_2|DivaPrefab|0|6|12|0|0|0|0|0
 |0016_2|DivaPrefab|1|7|11|0|0|0|1|0
+# 突撃ラブハート [Duet Version]
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0017|StageLighting|0|9|11|0|0|0|0||
 |0017|StageLighting|1|0|0|0|0|0|0||
 |0017|CameraClip|0|9|11|0|0|0|0||
@@ -250,6 +329,9 @@ Group : TODO explanation.
 |0017|DivaPrefab|0|9|11|0|0|0|0||
 |0017|VoiceChanger|0|9|0|0|0|0|0||
 |0017|StageChanger|0|9|11|0|0|0|0||
+# 突撃ラブハート [Duet Version] (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0017_2|StageLighting|0|8|7|0|0|0|0|0
 |0017_2|StageLighting|0|9|0|0|0|0|0|0
 |0017_2|StageLighting|1|5|9|0|0|0|0|0
@@ -296,6 +378,9 @@ Group : TODO explanation.
 |0017_2|DivaPrefab|0|9|0|0|0|0|0|0
 |0017_2|DivaPrefab|1|9|17|0|0|0|2|0
 |0017_2|DivaPrefab|1|0|0|0|0|0|2|0
+# ノーザンクロス
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0018|StageLighting|0|9|0|0|0|0|0||
 |0018|StageLighting|1|0|0|0|0|0|0||
 |0018|StagePrefab|0|0|0|0|0|0|0||
@@ -309,6 +394,9 @@ Group : TODO explanation.
 |0018|DivaPrefab|7|8|0|0|0|0|0||
 |0018|DivaPrefab|8|9|0|0|0|0|0||
 |0018|DivaPrefab|9|10|0|0|0|0|0||
+# 私の彼はパイロット（PartⅠ）
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0019|StageLighting|0|9|0|0|0|0|0||
 |0019|StageLighting|1|10|10|0|0|0|0||
 |0019|StageLighting|2|10|15|0|0|0|0||
@@ -333,10 +421,16 @@ Group : TODO explanation.
 |0019|DivaPrefab|2|10|10|0|0|0|0||
 |0019|DivaPrefab|3|9|0|0|0|0|0||
 |0019|StageChanger|0|10|15|0|0|0|0||
+# いけないボーダーライン
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0020|StageLighting|0|9|0|0|0|0|0||
 |0020|StageLighting|1|0|0|0|0|0|0||
 |0020|StagePrefab|0|2|2|0|0|0|0||
 |0020|StagePrefab|1|9|0|0|0|0|0||
+# ライオン
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0021|StageLighting|0|9|0|0|0|0|0||
 |0021|StageLighting|1|0|0|0|0|0|0||
 |0021|StagePrefab|0|2|2|0|0|0|0||
@@ -348,6 +442,9 @@ Group : TODO explanation.
 |0021|StagePrefab|6|9|0|0|0|0|0||
 |0021|StagePrefab|7|0|0|0|0|0|0||
 |0021|DivaPrefab|0|9|0|0|0|0|0||
+# ライオン (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0021_2|StageLighting|0|9|0|0|0|0|0|0
 |0021_2|StageLighting|1|7|15|0|0|0|0|0
 |0021_2|StageLighting|1|-9|0|0|0|0|0|0
@@ -388,6 +485,9 @@ Group : TODO explanation.
 |0021_2|DivaPrefab|2|-9|0|0|0|2|3|0
 |0021_2|StageChanger|0|7|15|0|0|0|0|0
 |0021_2|StageChanger|0|-9|0|0|0|0|0|0
+# 一度だけの恋なら
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0022|StageLighting|0|9|0|0|0|0|0||
 |0022|StageLighting|1|0|0|0|0|0|0||
 |0022|CameraClip|0|1|0|0|0|0|0||
@@ -403,6 +503,9 @@ Group : TODO explanation.
 |0022|StagePrefab|0|0|0|0|0|0|0||
 |0022|VoiceChanger|0|4|0|15|20|0|0||
 |0022|VoiceChanger|1|5|0|15|20|0|0||
+# 一度だけの恋なら (3 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0022_3|StageLighting|0|9|0|0|0|0|0|0
 |0022_3|StageLighting|1|0|0|0|0|0|0|0
 |0022_3|StagePrefab|0|9|0|0|0|0|0|0
@@ -440,6 +543,9 @@ Group : TODO explanation.
 |0022_3|DivaPrefab|4|9|0|0|0|0|3|0
 |0022_3|VoiceChanger|0|4|0|15|20|0|0|0
 |0022_3|VoiceChanger|1|5|0|15|20|0|0|0
+# ルンがピカッと光ったら
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0023|StageLighting|0|1|20|0|0|0|0||
 |0023|StageLighting|1|1|7|0|0|0|0||
 |0023|StageLighting|2|1|0|0|0|0|0||
@@ -456,6 +562,9 @@ Group : TODO explanation.
 |0023|VoiceChanger|0|1|0|0|0|0|0||
 |0023|StageChanger|0|1|7|0|0|0|0||
 |0023|StageChanger|1|1|20|0|0|0|0||
+# ルンがピカッと光ったら (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0023_2|StageLighting|0|0|0|0|0|0|0|0
 |0023_2|CameraClip|0|1|21|0|0|1|0|0
 |0023_2|CameraClip|1|2|18|0|0|1|0|0
@@ -478,6 +587,9 @@ Group : TODO explanation.
 |0023_2|DivaPrefab|6|-9|0|0|0|1|2|0
 |0023_2|DivaPrefab|7|9|0|0|0|1|8|0
 |0023_2|StageChanger|0|0|0|0|0|0|0|0
+# 不確定性☆COSMIC MOVEMENT
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0024|StageLighting|0|1|4|0|0|0|0||
 |0024|StageLighting|1|9|0|0|0|0|0||
 |0024|StageLighting|2|0|0|0|0|0|0||
@@ -487,6 +599,9 @@ Group : TODO explanation.
 |0024|StagePrefab|0|1|4|0|0|0|0||
 |0024|DivaPrefab|0|3|3|0|0|0|0||
 |0024|DivaPrefab|1|9|0|0|0|0|0||
+# 不確定性☆COSMIC MOVEMENT (3 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0024_3|StageLighting|0|9|0|0|0|0|0|0
 |0024_3|StageLighting|1|-9|0|0|0|0|0|0
 |0024_3|StagePrefab|0|1|4|0|0|0|0|0
@@ -507,6 +622,9 @@ Group : TODO explanation.
 |0024_3|DivaPrefab|4|-9|0|0|0|0|1|0
 |0024_3|DivaPrefab|5|2|26|0|0|1|1|0
 |0024_3|DivaPrefab|5|-9|0|0|0|0|1|0
+# 恋! ハレイション THE WAR
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0025|StageLighting|0|3|6|0|0|0|0||
 |0025|StageLighting|1|4|14|0|0|0|0||
 |0025|StageLighting|2|9|0|0|0|0|0||
@@ -531,6 +649,9 @@ Group : TODO explanation.
 |0025|DivaPrefab|10|10|0|0|0|0|0||
 |0025|VoiceChanger|0|2|2|0|0|0|0||
 |0025|StageChanger|0|4|14|0|0|0|0||
+# 恋! ハレイション THE WAR (3 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0025_3|StageLighting|0|3|26|0|0|1|0|0
 |0025_3|StageLighting|0|-9|0|0|0|2|0|0
 |0025_3|StageLighting|0|-9|0|0|0|3|0|0
@@ -585,12 +706,21 @@ Group : TODO explanation.
 |0025_3|DivaPrefab|3|9|0|0|0|0|4/4|0
 |0025_3|DivaPrefab|3|9|0|0|0|0|4/5|0
 |0025_3|StageChanger|0|0|0|0|0|0|0|0
+# アナタノオト
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0026|StageLighting|0|9|0|0|0|0|0||
 |0026|StageLighting|1|0|0|0|0|0|0||
 |0026|DivaPrefab|0|9|0|0|0|0|0||
+# アイモ
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0027|StageLighting|0|9|0|0|0|0|0||
 |0027|StageLighting|1|0|0|0|0|0|0||
 |0027|StagePrefab|0|9|0|0|0|0|0||
+# ねこ日記
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0028|StageLighting|0|9|0|0|0|0|0||
 |0028|StageLighting|1|6|20|0|0|0|0||
 |0028|StageLighting|2|0|0|0|0|0|0||
@@ -599,6 +729,9 @@ Group : TODO explanation.
 |0028|StagePrefab|0|6|20|0|0|0|0||
 |0028|DivaPrefab|0|6|20|0|0|0|0||
 |0028|StageChanger|0|9|0|0|0|0|0||
+# ジリティック♡BEGINNER
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0029|StageLighting|0|4|3|0|0|0|0||
 |0029|StageLighting|1|4|19|0|0|0|0||
 |0029|StageLighting|2|5|21|0|0|0|0||
@@ -616,6 +749,9 @@ Group : TODO explanation.
 |0029|StageChanger|0|4|3|0|0|0|0||
 |0029|StageChanger|1|4|19|0|0|0|0||
 |0029|StageChanger|2|5|21|0|0|0|0||
+# ジリティック♡BEGINNER (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0029_2|StageLighting|0|9|6|0|0|0|0|0
 |0029_2|StageLighting|1|9|0|0|0|0|0|0
 |0029_2|StageLighting|2|0|0|0|0|0|0|0
@@ -661,6 +797,9 @@ Group : TODO explanation.
 |0029_2|DivaPrefab|1|9|6|0|0|0|1/1|0
 |0029_2|DivaPrefab|1|-4|0|0|0|0|1/1|0
 |0029_2|DivaPrefab|2|9|6|0|0|0|2|9
+# 放課後オーバーフロウ
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0030|StageLighting|0|9|0|0|0|0|0||
 |0030|StageLighting|1|6|17|0|0|0|0||
 |0030|StageLighting|2|1|11|0|0|0|0||
@@ -682,6 +821,9 @@ Group : TODO explanation.
 |0030|DivaPrefab|3|6|25|0|0|0|0||
 |0030|DivaPrefab|4|0|0|0|0|0|0||
 |0030|StageChanger|0|6|25|0|0|0|0||
+# AXIA～ダイスキでダイキライ～
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0031|StageLighting|0|3|17|0|0|0|0||
 |0031|StageLighting|1|0|0|0|0|0|0||
 |0031|CameraClip|0|3|2|0|0|0|0||
@@ -694,8 +836,14 @@ Group : TODO explanation.
 |0031|VoiceChanger|0|3|17|0|0|0|0||
 |0031|VoiceChanger|1|3|0|8|6|0|0||
 |0031|StageChanger|0|3|17|0|0|0|0||
+# POWER TO THE DREAM
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0032|StageLighting|0|9|0|0|0|0|0||
 |0032|StageLighting|1|0|0|0|0|0|0||
+# サヨナラノツバサ 〜 the end of triangle
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0033|StageLighting|0|6|3|0|0|0|0||
 |0033|StageLighting|1|7|4|0|0|0|0||
 |0033|StageLighting|2|9|0|0|0|0|0||
@@ -716,6 +864,9 @@ Group : TODO explanation.
 |0033|VoiceChanger|6|6|0|55|30|0|0||
 |0033|StageChanger|0|6|3|0|0|0|0||
 |0033|StageChanger|1|7|4|0|0|0|0||
+# サヨナラノツバサ 〜 the end of triangle (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0033_2|StageLighting|0|9|0|0|0|0|0|0
 |0033_2|StageLighting|1|0|0|0|0|0|0|0
 |0033_2|StagePrefab|0|9|0|0|0|0|0|0
@@ -748,6 +899,9 @@ Group : TODO explanation.
 |0033_2|VoiceChanger|2|0|0|28|0|0|2/1|0
 |0033_2|VoiceChanger|3|6|0|55|30|0|3|0
 |0033_2|StageChanger|0|0|0|0|0|0|0|0
+# 僕らの戦場
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0034|StageLighting|0|1|4|0|0|0|0||
 |0034|StageLighting|1|9|0|0|0|0|0||
 |0034|StageLighting|2|0|0|0|0|0|0||
@@ -755,6 +909,9 @@ Group : TODO explanation.
 |0034|StagePrefab|1|9|0|0|0|0|0||
 |0034|DivaPrefab|0|9|0|0|0|0|0||
 |0034|StageChanger|0|1|4|0|0|0|0||
+# DYNAMITE EXPLOSION
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0035|StageLighting|0|9|2|0|0|0|0||
 |0035|StageLighting|1|9|0|0|0|0|0||
 |0035|StageLighting|2|0|0|0|0|0|0||
@@ -763,6 +920,9 @@ Group : TODO explanation.
 |0035|StagePrefab|2|0|0|0|0|0|0||
 |0035|DivaPrefab|0|9|2|0|0|0|0||
 |0035|StageChanger|0|9|2|0|0|0|0||
+# シルバームーン・レッドムーン
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0036|StageLighting|0|10|4|0|0|0|0||
 |0036|StageLighting|1|9|0|0|0|0|0||
 |0036|StageLighting|2|0|0|0|0|0|0||
@@ -771,6 +931,9 @@ Group : TODO explanation.
 |0036|StagePrefab|0|10|4|0|0|0|0||
 |0036|DivaPrefab|0|10|4|0|0|0|0||
 |0036|StageChanger|0|9|0|0|0|0|0||
+# ギラギラサマー (^ω^)ノ
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0037|StageLighting|0|7|5|0|0|0|0||
 |0037|StageLighting|1|9|0|0|0|0|0||
 |0037|StageLighting|2|0|0|0|0|0|0||
@@ -781,6 +944,9 @@ Group : TODO explanation.
 |0037|DivaPrefab|0|7|5|0|0|0|0||
 |0037|DivaPrefab|1|9|0|0|0|0|0||
 |0037|DivaPrefab|2|0|0|0|0|0|0||
+# ファミリーマート・コスモス
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0038|CameraClip|0|6|1|0|0|0|0||
 |0038|DivaClip|0|6|1|0|0|0|0||
 |0038|DivaPrefab|0|1|0|0|0|0|0||
@@ -793,9 +959,15 @@ Group : TODO explanation.
 |0038|DivaPrefab|7|8|0|0|0|0|0||
 |0038|DivaPrefab|8|10|0|0|0|0|0||
 |0038|DivaPrefab|9|6|0|0|0|0|0||
+# Walküre Attack!
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0039|StageLighting|0|9|0|0|0|0|0||
 |0039|StageLighting|1|0|0|0|0|0|0||
 |0039|StagePrefab|0|9|0|0|0|0|0||
+# Walküre Attack! (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0039_2|StageLighting|0|9|0|0|0|0|0|0
 |0039_2|StageLighting|1|5|18|0|0|1|1|0
 |0039_2|StageLighting|2|-9|0|0|0|0|1|0
@@ -808,6 +980,9 @@ Group : TODO explanation.
 |0039_2|DivaPrefab|0|5|18|0|0|1|0|0
 |0039_2|DivaPrefab|0|-9|0|0|0|0|0|0
 |0039_2|DivaPrefab|1|0|0|0|0|1|0|0
+# 0-G Love
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0040|StageLighting|0|9|0|0|0|0|0||
 |0040|StageLighting|1|0|0|0|0|0|0||
 |0040|StagePrefab|0|10|5|0|0|0|0||
@@ -823,6 +998,9 @@ Group : TODO explanation.
 |0040|DivaPrefab|7|8|0|0|0|0|0||
 |0040|DivaPrefab|8|10|0|0|0|0|0||
 |0040|DivaPrefab|9|9|0|0|0|0|0||
+# Silent Hacker
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0041|StageLighting|0|9|0|0|0|0|0||
 |0041|StageLighting|1|5|27|0|0|0|0||
 |0041|StageLighting|2|0|0|0|0|0|0||
@@ -833,6 +1011,9 @@ Group : TODO explanation.
 |0041|StagePrefab|2|5|0|0|0|0|0||
 |0041|DivaPrefab|0|5|5|0|0|0|0||
 |0041|DivaPrefab|1|9|0|0|0|0|0||
+# God Bless You
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0042|StageLighting|0|9|0|0|0|0|0||
 |0042|StageLighting|1|0|0|0|0|0|0||
 |0042|CameraClip|0|1|8|0|0|0|0||
@@ -848,6 +1029,9 @@ Group : TODO explanation.
 |0042|DivaPrefab|1|9|0|0|0|0|0||
 |0042|DivaPrefab|2|5|0|0|0|0|0||
 |0042|DivaPrefab|3|0|0|0|0|0|0||
+# HOLY LONELY LIGHT [Duet Version]
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0043|StageLighting|0|9|3|0|0|0|0||
 |0043|StageLighting|1|8|3|0|0|0|0||
 |0043|StageLighting|2|9|0|0|0|0|0||
@@ -859,6 +1043,9 @@ Group : TODO explanation.
 |0043|DivaPrefab|0|9|3|0|0|0|0||
 |0043|DivaPrefab|1|8|3|0|0|0|0||
 |0043|DivaPrefab|2|9|0|0|0|0|0||
+# HOLY LONELY LIGHT [Duet Version] (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0043_2|StageLighting|0|9|9|0|0|0|0|0
 |0043_2|StageLighting|0|0|0|0|0|0|0|0
 |0043_2|StageLighting|0|9|0|0|0|0|0/1|0
@@ -942,6 +1129,9 @@ Group : TODO explanation.
 |0043_2|DivaPrefab|20|-9|0|0|0|1|10/1|0
 |0043_2|StageChanger|0|9|9|0|0|0|0|0
 |0043_2|StageChanger|0|8|10|0|0|0|0/1|0
+# pink monsoon
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0044|StageLighting|0|9|0|0|0|0|0||
 |0044|StageLighting|1|0|0|0|0|0|0||
 |0044|CameraClip|0|2|5|0|0|0|0||
@@ -949,6 +1139,9 @@ Group : TODO explanation.
 |0044|StagePrefab|0|2|5|0|0|0|0||
 |0044|StagePrefab|1|7|6|0|0|0|0||
 |0044|DivaPrefab|0|9|0|0|0|0|0||
+# 虹いろ・クマクマ
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0045|StageLighting|0|9|0|0|0|0|0||
 |0045|StageLighting|1|6|11|0|0|0|0||
 |0045|StageLighting|2|0|0|0|0|0|0||
@@ -971,6 +1164,9 @@ Group : TODO explanation.
 |0045|DivaPrefab|7|8|0|0|0|0|0||
 |0045|DivaPrefab|8|10|0|0|0|0|0||
 |0045|DivaPrefab|9|9|0|0|0|0|0||
+# SEVENTH MOON
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0046|StageLighting|0|9|5|0|0|0|0||
 |0046|StageLighting|1|8|5|0|0|0|0||
 |0046|StageLighting|2|9|0|0|0|0|0||
@@ -984,10 +1180,16 @@ Group : TODO explanation.
 |0046|DivaPrefab|0|9|0|0|0|0|0||
 |0046|StageChanger|0|8|5|0|0|0|0||
 |0046|StageChanger|1|9|5|0|0|0|0||
+# Hear The Universe
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0047|StageLighting|0|9|0|0|0|0|0||
 |0047|StageLighting|1|0|0|0|0|0|0||
 |0047|DivaPrefab|0|9|0|0|0|0|0||
 |0047|VoiceChanger|0|5|0|15|20|0|0||
+# Hear The Universe (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0047_2|StageLighting|0|9|0|0|0|0|0|0
 |0047_2|StageLighting|1|4|20|0|0|0|0|0
 |0047_2|StageLighting|1|-9|0|0|0|0|0|0
@@ -1008,6 +1210,9 @@ Group : TODO explanation.
 |0047_2|DivaPrefab|3|0|0|0|0|1|0|0
 |0047_2|DivaPrefab|4|-9|0|0|0|2|1|0
 |0047_2|StageChanger|0|0|0|0|0|0|0|0
+# 星間イヴ（星間飛行 christmas ver.）
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0048|StageLighting|0|4|4|0|0|0|0||
 |0048|StageLighting|1|9|0|0|0|0|0||
 |0048|StageLighting|2|0|0|0|0|0|0||
@@ -1026,6 +1231,9 @@ Group : TODO explanation.
 |0048|DivaPrefab|7|8|0|0|0|0|0||
 |0048|DivaPrefab|8|9|0|0|0|0|0||
 |0048|DivaPrefab|9|10|0|0|0|0|0||
+# dシュディスタb
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0049|StageLighting|0|6|10|0|0|0|0||
 |0049|StageLighting|1|7|7|0|0|0|0||
 |0049|StageLighting|2|9|0|0|0|0|0||
@@ -1041,6 +1249,9 @@ Group : TODO explanation.
 |0049|DivaPrefab|0|6|10|0|0|0|0||
 |0049|DivaPrefab|1|7|7|0|0|0|0||
 |0049|DivaPrefab|2|9|0|0|0|0|0||
+# 絶対零度θノヴァティック
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0050|StageLighting|0|9|0|0|0|0|0||
 |0050|StageLighting|1|3|16|0|0|0|0||
 |0050|StageLighting|2|0|0|0|0|0|0||
@@ -1066,6 +1277,9 @@ Group : TODO explanation.
 |0050|DivaPrefab|4|2|8|0|0|0|0||
 |0050|DivaPrefab|5|1|9|0|0|0|0||
 |0050|StageChanger|0|3|16|0|0|0|0||
+# やさしさSAYONARA
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0051|StageLighting|0|10|6|0|0|0|0||
 |0051|StageLighting|1|9|0|0|0|0|0||
 |0051|StageLighting|2|0|0|0|0|0|0||
@@ -1082,6 +1296,9 @@ Group : TODO explanation.
 |0051|DivaPrefab|7|8|0|0|0|0|0||
 |0051|DivaPrefab|8|10|0|0|0|0|0||
 |0051|StageChanger|0|9|0|0|0|0|0||
+# そうだよ。
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0052|StageLighting|0|9|0|0|0|0|0||
 |0052|StageLighting|1|6|7|0|0|0|0||
 |0052|StageLighting|2|0|0|0|0|0|0||
@@ -1096,6 +1313,9 @@ Group : TODO explanation.
 |0052|DivaPrefab|4|7|0|0|0|0|0||
 |0052|DivaPrefab|5|0|0|0|0|0|0||
 |0052|VoiceChanger|0|0|0|18|0|0|0||
+# おにゃの子☆girl
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0053|StageLighting|0|9|0|0|0|0|0||
 |0053|StageLighting|1|0|0|0|0|0|0||
 |0053|CameraClip|0|3|4|0|0|0|0||
@@ -1121,6 +1341,9 @@ Group : TODO explanation.
 |0053|DivaPrefab|3|2|10|0|0|0|0||
 |0053|DivaPrefab|4|5|19|0|0|0|0||
 |0053|DivaPrefab|5|1|37|0|0|0|0||
+# おにゃの子☆girl (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0053_2|StageLighting|0|9|0|0|0|0|0|0
 |0053_2|StageLighting|1|4|18|0|0|1|0|0
 |0053_2|StageLighting|2|10|22|0|0|1|0|0
@@ -1170,6 +1393,9 @@ Group : TODO explanation.
 |0053_2|DivaPrefab|7|-9|0|0|0|0|3|0
 |0053_2|DivaPrefab|8|5|24|0|0|1|3|0
 |0053_2|DivaPrefab|8|-9|0|0|0|0|3|0
+# GIRAFFE BLUES
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0054|StageLighting|0|1|31|0|0|0|0||
 |0054|StageLighting|1|-9|0|0|0|0|0||
 |0054|StageLighting|2|9|0|0|0|0|0||
@@ -1182,12 +1408,18 @@ Group : TODO explanation.
 |0054|DivaPrefab|1|1|31|0|0|0|0||
 |0054|DivaPrefab|2|-9|0|0|0|0|0||
 |0054|DivaPrefab|3|9|0|0|0|0|0||
+# Get it on ～光速クライmax
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0055|StageLighting|0|9|0|0|0|0|0||
 |0055|StageLighting|1|0|0|0|0|0|0||
 |0055|StagePrefab|0|9|0|0|0|0|0||
 |0055|StagePrefab|1|7|8|0|0|0|0||
 |0055|StagePrefab|2|6|13|0|0|0|0||
 |0055|StagePrefab|3|0|0|0|0|0|0||
+# Get it on ～光速クライmax (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0055_2|StageLighting|0|9|0|0|0|0|0|0
 |0055_2|StageLighting|1|6|27|0|0|1|0|0
 |0055_2|StageLighting|2|-9|0|0|0|0|0|0
@@ -1202,6 +1434,9 @@ Group : TODO explanation.
 |0055_2|StagePrefab|4|-9|0|0|0|0|2|0
 |0055_2|DivaPrefab|0|6|27|0|0|1|0|0
 |0055_2|StageChanger|0|0|0|0|0|0|0|0
+# シンデレラ
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0056|StageLighting|0|9|0|0|0|0|0||
 |0056|StageLighting|1|10|20|0|0|0|0||
 |0056|StageLighting|2|1|26|0|0|0|0||
@@ -1219,6 +1454,9 @@ Group : TODO explanation.
 |0056|DivaPrefab|1|10|0|0|0|0|0||
 |0056|DivaPrefab|2|1|26|0|0|0|0||
 |0056|DivaPrefab|3|0|0|0|0|0|0||
+# NEO STREAM
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0057|StageLighting|0|9|0|0|0|0|0||
 |0057|StageLighting|1|1|23|0|0|0|0||
 |0057|StageLighting|2|2|19|0|0|0|0||
@@ -1248,6 +1486,9 @@ Group : TODO explanation.
 |0057|DivaPrefab|3|3|21|0|0|0|0||
 |0057|DivaPrefab|4|4|21|0|0|0|0||
 |0057|DivaPrefab|5|5|23|0|0|0|0||
+# オベリスク
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0058|StageLighting|0|9|0|0|0|0|0||
 |0058|StageLighting|1|7|27|0|0|0|0||
 |0058|StageLighting|2|0|0|0|0|0|0||
@@ -1259,6 +1500,12 @@ Group : TODO explanation.
 |0058|DivaPrefab|0|7|27|0|0|0|0||
 |0058|DivaPrefab|1|9|0|0|0|0|0||
 |0058|StageChanger|0|7|27|0|0|0|0||
+# ヴァージンストーリー
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# ヴァージンストーリー (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0059_2|StageLighting|0|9|8|0|0|0|0|0
 |0059_2|StageLighting|0|7|20|0|0|0|0/1|0
 |0059_2|StageLighting|1|0|0|0|0|0|0|0
@@ -1283,6 +1530,9 @@ Group : TODO explanation.
 |0059_2|DivaPrefab|4|9|0|0|0|1|3|9
 |0059_2|StageChanger|0|9|8|0|0|0|0|0
 |0059_2|StageChanger|0|7|20|0|0|0|0/1|0
+# LOVE! THUNDER GLOW
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0060|StageLighting|0|9|0|0|0|0|0||
 |0060|StageLighting|1|2|6|0|0|0|0||
 |0060|StageLighting|2|4|9|0|0|0|0||
@@ -1301,6 +1551,9 @@ Group : TODO explanation.
 |0060|DivaPrefab|7|8|0|0|0|0|0||
 |0060|DivaPrefab|8|9|0|0|0|0|0||
 |0060|DivaPrefab|9|10|0|0|0|0|0||
+# マクロス
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0061|StageLighting|0|10|7|0|0|0|0||
 |0061|StageLighting|1|1|16|0|0|0|0||
 |0061|StageLighting|2|3|11|0|0|0|0||
@@ -1316,6 +1569,9 @@ Group : TODO explanation.
 |0061|StageChanger|0|10|7|0|0|0|0||
 |0061|StageChanger|1|1|16|0|0|0|0||
 |0061|StageChanger|2|3|11|0|0|0|0||
+# 禁断のエリクシア
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0062|StageLighting|0|9|0|0|0|0|0||
 |0062|StageLighting|1|7|33|0|0|0|0||
 |0062|StageLighting|2|0|0|0|0|0|0||
@@ -1336,6 +1592,9 @@ Group : TODO explanation.
 |0062|DivaPrefab|8|8|0|0|0|0|0||
 |0062|DivaPrefab|9|10|0|0|0|0|0||
 |0062|DivaPrefab|10|9|0|0|0|0|0||
+# 風は予告なく吹く
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0063|StageLighting|0|9|0|0|0|0|0||
 |0063|StageLighting|1|0|0|0|0|0|0||
 |0063|StagePrefab|0|9|0|0|0|0|0||
@@ -1345,6 +1604,9 @@ Group : TODO explanation.
 |0063|StagePrefab|4|0|0|0|0|0|0||
 |0063|DivaPrefab|0|9|0|0|0|0|0||
 |0063|DivaPrefab|1|1|0|0|0|0|0||
+# 恋はドッグファイト （FIRST LIVE in アトランティスドーム）
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0064|StageLighting|0|9|0|0|0|0|0||
 |0064|StageLighting|1|6|26|0|0|0|0||
 |0064|StageLighting|2|7|28|0|0|0|0||
@@ -1359,6 +1621,9 @@ Group : TODO explanation.
 |0064|DivaPrefab|0|6|37|0|0|0|1||
 |0064|DivaPrefab|1|-9|0|0|0|0|0||
 |0064|DivaPrefab|2|9|0|0|0|0|0||
+# REMEMBER 16
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0065|StageLighting|0|9|0|0|0|0|0||
 |0065|StageLighting|1|8|12|0|0|0|0||
 |0065|StageLighting|2|0|0|0|0|0|0||
@@ -1372,6 +1637,9 @@ Group : TODO explanation.
 |0065|DivaPrefab|1|8|12|0|0|0|0||
 |0065|DivaPrefab|2|9|0|0|0|0|0||
 |0065|DivaPrefab|3|0|0|0|0|0|0||
+# SUBMARINE STREET
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0066|StageLighting|0|9|19|0|0|0|0||
 |0066|StageLighting|1|9|4|0|0|0|0||
 |0066|StageLighting|2|0|0|0|0|0|0||
@@ -1383,6 +1651,9 @@ Group : TODO explanation.
 |0066|DivaPrefab|0|9|4|0|0|0|0||
 |0066|VoiceChanger|0|9|0|0|0|0|0||
 |0066|StageChanger|0|9|4|0|0|0|0||
+# 蒼のエーテル
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0067|StageLighting|0|6|30|0|0|0|0||
 |0067|StageLighting|1|8|19|0|0|0|0||
 |0067|StageLighting|2|0|0|0|0|0|0||
@@ -1395,6 +1666,9 @@ Group : TODO explanation.
 |0067|DivaPrefab|0|9|0|0|0|0|0||
 |0067|DivaPrefab|1|6|0|0|0|0|0||
 |0067|DivaPrefab|2|-9|0|0|0|0|0||
+# ワルキューレがとまらない
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0068|StageLighting|0|5|14|0|0|0|0||
 |0068|StageLighting|1|0|0|0|0|0|0||
 |0068|CameraClip|0|5|14|0|0|0|0||
@@ -1406,6 +1680,9 @@ Group : TODO explanation.
 |0068|StagePrefab|4|9|0|0|0|0|0||
 |0068|StagePrefab|5|0|0|0|0|0|0||
 |0068|StageChanger|0|5|14|0|0|0|0||
+# 涙目爆発音
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0069|StageLighting|0|9|0|0|0|0|0||
 |0069|StageLighting|1|3|5|0|0|0|0||
 |0069|StageLighting|2|5|8|0|0|0|0||
@@ -1423,6 +1700,9 @@ Group : TODO explanation.
 |0069|StageChanger|0|3|5|0|0|0|0||
 |0069|StageChanger|1|5|8|0|0|0|0||
 |0069|StageChanger|2|3|22|0|0|0|0||
+# 涙目爆発音 (3 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0069_3|StageLighting|0|3|28|0|0|0|0|0
 |0069_3|StageLighting|0|4|30|0|0|0|0/1|0
 |0069_3|StageLighting|0|5|30|0|0|0|0/2|0
@@ -1486,6 +1766,9 @@ Group : TODO explanation.
 |0069_3|StageChanger|1|1|28|0|0|0|0/2|0
 |0069_3|StageChanger|1|2|24|0|0|0|0/3|0
 |0069_3|StageChanger|1|4|4|0|0|0|0/4|0
+# 愛・おぼえていますか〜bless the little queen
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0070|StageLighting|0|9|0|0|0|0|0||
 |0070|StageLighting|1|6|9|0|0|0|0||
 |0070|StageLighting|2|0|0|0|0|0|0||
@@ -1498,6 +1781,12 @@ Group : TODO explanation.
 |0070|DivaPrefab|0|9|0|0|0|0|0||
 |0070|DivaPrefab|1|6|9|0|0|0|0||
 |0070|StageChanger|0|6|9|0|0|0|0||
+# What 'bout my star?@Formo
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# 妖精
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0072|StageLighting|0|9|0|0|0|0|0||
 |0072|StageLighting|1|0|0|0|0|0|0||
 |0072|StagePrefab|0|9|0|0|0|0|0||
@@ -1509,6 +1798,9 @@ Group : TODO explanation.
 |0072|DivaPrefab|2|3|24|0|0|0|0||
 |0072|DivaPrefab|3|7|0|0|0|0|0||
 |0072|DivaPrefab|4|0|0|0|0|0|0||
+# 破滅の純情
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0073|StageLighting|0|9|0|0|0|0|0||
 |0073|StageLighting|1|0|0|0|0|0|0||
 |0073|StagePrefab|0|9|0|0|0|0|0||
@@ -1519,6 +1811,9 @@ Group : TODO explanation.
 |0073|StagePrefab|5|5|0|0|0|0|0||
 |0073|StagePrefab|6|0|0|0|0|0|0||
 |0073|DivaPrefab|0|9|0|0|0|0|0||
+# 永遠
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0074|StageLighting|0|9|0|0|0|0|0||
 |0074|StageLighting|1|0|0|0|0|0|0||
 |0074|CameraClip|0|7|32|0|0|0|0||
@@ -1535,6 +1830,9 @@ Group : TODO explanation.
 |0074|DivaPrefab|3|5|22|0|0|0|0||
 |0074|DivaPrefab|4|6|31|0|0|0|0||
 |0074|DivaPrefab|5|0|0|0|0|0|0||
+# ホシキラ
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0075|StageLighting|0|9|0|0|0|0|0||
 |0075|StageLighting|1|6|19|0|0|0|0||
 |0075|StageLighting|2|0|0|0|0|0|0||
@@ -1543,6 +1841,9 @@ Group : TODO explanation.
 |0075|StagePrefab|1|6|19|0|0|0|0||
 |0075|StagePrefab|2|-9|0|0|0|0|0||
 |0075|DivaPrefab|0|-9|0|0|0|0|0||
+# Absolute 5
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0076|StageLighting|0|9|0|0|0|0|0||
 |0076|StageLighting|1|0|0|0|0|0|0||
 |0076|StagePrefab|0|9|0|0|0|0|0||
@@ -1553,8 +1854,14 @@ Group : TODO explanation.
 |0076|StagePrefab|5|5|4|0|0|0|0||
 |0076|StagePrefab|6|0|0|0|0|0|0||
 |0076|DivaPrefab|0|9|0|0|0|0|0||
+# 不確定性☆COSMIC MOVEMENT
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0077|StageLighting|0|0|0|0|0|0|0||
 |0077|StagePrefab|0|0|0|0|0|0|0||
+# GIRAFFE BLUES〜Kaname Solo Requiem〜
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0078|StageLighting|0|9|0|0|0|0|0||
 |0078|StageLighting|1|0|0|0|0|0|0||
 |0078|CameraClip|0|3|0|0|0|0|0||
@@ -1564,9 +1871,18 @@ Group : TODO explanation.
 |0078|DivaPrefab|0|9|0|0|0|0|0||
 |0078|DivaPrefab|1|3|9|0|0|0|0||
 |0078|DivaPrefab|2|0|0|0|0|0|0||
+# 宇宙兄弟船
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# ルンがピカッと光ったら
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0080|StageLighting|0|0|0|0|0|0|0||
 |0080|StagePrefab|0|10|999|0|0|0|0||
 |0080|DivaPrefab|0|0|0|0|0|0|0||
+# イゾラド
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0081|StageLighting|0|9|0|0|0|0|0||
 |0081|StageLighting|1|0|0|0|0|0|0||
 |0081|CameraClip|0|7|35|0|0|0|0||
@@ -1583,6 +1899,9 @@ Group : TODO explanation.
 |0081|DivaPrefab|3|7|0|0|0|0|0||
 |0081|DivaPrefab|4|6|0|0|0|0|0||
 |0081|DivaPrefab|5|0|0|0|0|0|0||
+# ランナー -リンミンメイ･バージョン-
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0082|StageLighting|0|9|0|0|0|0|0||
 |0082|StageLighting|1|0|0|0|0|0|0||
 |0082|StagePrefab|0|9|0|0|0|0|0||
@@ -1599,6 +1918,9 @@ Group : TODO explanation.
 |0082|DivaPrefab|7|8|0|0|0|0|0||
 |0082|DivaPrefab|8|10|9|0|0|0|0||
 |0082|DivaPrefab|9|10|0|0|0|0|0||
+# 愛は流れる
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0083|StageLighting|0|9|0|0|0|0|0||
 |0083|StageLighting|1|0|0|0|0|0|0||
 |0083|StagePrefab|0|9|0|0|0|0|0||
@@ -1606,6 +1928,9 @@ Group : TODO explanation.
 |0083|StagePrefab|2|10|0|0|0|0|0||
 |0083|StagePrefab|3|0|0|0|0|0|0||
 |0083|DivaPrefab|0|10|11|0|0|0|0||
+# SUNSET BEACH
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0084|StageLighting|0|9|0|0|0|0|0||
 |0084|StageLighting|1|10|19|0|0|0|0||
 |0084|StageLighting|2|0|0|0|0|0|0||
@@ -1628,6 +1953,9 @@ Group : TODO explanation.
 |0084|DivaPrefab|8|10|19|0|0|0|0||
 |0084|DivaPrefab|9|9|0|0|0|0|0||
 |0084|DivaPrefab|10|10|0|0|0|0|0||
+# ワルキューレは裏切らない
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0085|StageLighting|0|3|7|0|0|0|0||
 |0085|StageLighting|1|2|9|0|0|0|0||
 |0085|StageLighting|2|2|16|0|0|0|0||
@@ -1648,6 +1976,9 @@ Group : TODO explanation.
 |0085|StageChanger|0|3|7|0|0|0|0||
 |0085|StageChanger|1|2|9|0|0|0|0||
 |0085|StageChanger|2|2|16|0|0|0|0||
+# シェリルの宇宙兄弟船
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0086|StageLighting|0|9|0|0|0|0|0||
 |0086|StageLighting|1|0|0|0|0|0|0||
 |0086|StagePrefab|0|9|0|0|0|0|0||
@@ -1662,6 +1993,9 @@ Group : TODO explanation.
 |0086|DivaPrefab|6|7|0|0|0|0|0||
 |0086|DivaPrefab|7|8|0|0|0|0|0||
 |0086|DivaPrefab|8|10|0|0|0|0|0||
+# ゴ～～ジャス
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0087|StageLighting|0|9|0|0|0|0|0||
 |0087|StageLighting|1|0|0|0|0|0|0||
 |0087|StagePrefab|0|9|0|0|0|0|0||
@@ -1680,11 +2014,20 @@ Group : TODO explanation.
 |0087|DivaPrefab|7|8|0|0|0|0|0||
 |0087|DivaPrefab|8|10|0|0|0|0|0||
 |0087|DivaPrefab|9|9|0|0|0|0|0||
+# ランカと Brand New Peach
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0088|StageLighting|0|9|0|0|0|0|0||
 |0088|StageLighting|1|0|0|0|0|0|0||
 |0088|DivaPrefab|0|6|15|0|0|0|0||
 |0088|DivaPrefab|1|9|0|0|0|0|0||
 |0088|DivaPrefab|2|0|0|0|0|0|0||
+# Good job！
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# Good job！ (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0089_2|StageLighting|0|9|0|0|0|0|0|0
 |0089_2|StageLighting|1|6|29|0|0|1|0|0
 |0089_2|StageLighting|1|-9|0|0|0|0|0|0
@@ -1699,6 +2042,9 @@ Group : TODO explanation.
 |0089_2|StagePrefab|1|0|0|0|0|0|1|0
 |0089_2|DivaPrefab|0|6|29|0|0|1|0|6
 |0089_2|DivaPrefab|0|-9|0|0|0|0|0|6
+# チェンジ!!!!!
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0090|StageLighting|0|9|0|0|0|0|0||
 |0090|StageLighting|1|1|5|0|0|0|0||
 |0090|StageLighting|2|2|17|0|0|0|0||
@@ -1726,6 +2072,47 @@ Group : TODO explanation.
 |0090|DivaPrefab|3|4|15|0|0|0|0||
 |0090|DivaPrefab|4|5|16|0|0|0|0||
 |0090|DivaPrefab|5|0|0|0|0|0|0||
+# チェンジ!!!!! (5 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+|0090_5|StageLighting|0|2|30|0|0|1|4|0
+|0090_5|StageLighting|1|5|31|0|0|1|4|0
+|0090_5|StageLighting|2|9|0|0|0|0|3|0
+|0090_5|StageLighting|3|-9|0|0|0|0|4|0
+|0090_5|CameraClip|0|2|30|0|0|1|0|0
+|0090_5|CameraClip|0|-9|0|0|0|0|0|0
+|0090_5|CameraClip|0|-9|0|0|0|0|0|0
+|0090_5|CameraClip|0|-9|0|0|0|0|0|0
+|0090_5|CameraClip|0|-9|0|0|0|0|0|0
+|0090_5|CameraClip|1|5|31|0|0|1|0|0
+|0090_5|CameraClip|1|-9|0|0|0|0|0|0
+|0090_5|CameraClip|1|-9|0|0|0|0|0|0
+|0090_5|CameraClip|1|-9|0|0|0|0|0|0
+|0090_5|CameraClip|1|-9|0|0|0|0|0|0
+|0090_5|DivaClip|0|2|30|0|0|1|0|0
+|0090_5|DivaClip|0|-9|0|0|0|0|0|0
+|0090_5|DivaClip|0|-9|0|0|0|0|0|0
+|0090_5|DivaClip|0|-9|0|0|0|0|0|0
+|0090_5|DivaClip|0|-9|0|0|0|0|0|0
+|0090_5|DivaClip|1|5|31|0|0|1|0|0
+|0090_5|DivaClip|1|-9|0|0|0|0|0|0
+|0090_5|DivaClip|1|-9|0|0|0|0|0|0
+|0090_5|DivaClip|1|-9|0|0|0|0|0|0
+|0090_5|DivaClip|1|-9|0|0|0|0|0|0
+|0090_5|StagePrefab|0|5|31|0|0|1|1|0
+|0090_5|StagePrefab|1|2|30|0|0|1|1|0
+|0090_5|StagePrefab|2|0|0|0|0|0|1|0
+|0090_5|DivaPrefab|0|9|0|0|0|0|6|0
+|0090_5|DivaPrefab|1|2|30|0|0|1|1|0
+|0090_5|DivaPrefab|2|5|31|0|0|1|1|0
+|0090_5|DivaPrefab|3|-9|0|0|0|1|1|0
+|0090_5|DivaPrefab|4|0|0|0|0|2|2|0
+|0090_5|DivaPrefab|5|0|0|0|0|3|5|0
+|0090_5|DivaPrefab|6|0|0|0|0|4|3|0
+|0090_5|DivaPrefab|7|0|0|0|0|5|4|0
+# MY FRIENDS
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0091|StageLighting|0|9|0|0|0|0|0||
 |0091|StageLighting|1|8|13|0|0|0|0||
 |0091|StageLighting|2|0|0|0|0|0|0||
@@ -1737,6 +2124,12 @@ Group : TODO explanation.
 |0091|DivaPrefab|0|8|13|0|0|0|0||
 |0091|DivaPrefab|1|9|0|0|0|0|0||
 |0091|DivaPrefab|2|8|0|0|0|0|0||
+# サイレントでなんかいられない
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# サイレントでなんかいられない (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0092_2|StageLighting|0|9|0|0|0|0|0|0
 |0092_2|StageLighting|1|0|0|0|0|0|0|0
 |0092_2|StagePrefab|0|0|0|0|0|0|0|0
@@ -1784,6 +2177,9 @@ Group : TODO explanation.
 |0092_2|DivaPrefab|18|9|0|0|0|0|0|0
 |0092_2|DivaPrefab|19|9|0|0|0|0|10|0
 |0092_2|DivaPrefab|20|0|0|0|0|0|11|0
+# INFORMATION HIGH
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0093|StageLighting|0|9|0|0|0|0|0||
 |0093|StageLighting|1|-9|0|31|23|0|0||
 |0093|StageLighting|2|-9|0|32|24|0|0||
@@ -1804,6 +2200,9 @@ Group : TODO explanation.
 |0093|DivaPrefab|2|-9|0|51|28|0|0||
 |0093|VoiceChanger|0|0|0|31|23|0|0||
 |0093|VoiceChanger|1|0|0|32|24|0|0||
+# ようこそ! ワルキューレ・ワールドへ
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0094|StageLighting|0|9|0|0|0|0|0||
 |0094|StageLighting|1|4|13|0|0|0|0||
 |0094|StageLighting|2|5|13|0|0|0|0||
@@ -1838,6 +2237,13 @@ Group : TODO explanation.
 |0094|DivaPrefab|4|2|13|0|0|0|0||
 |0094|DivaPrefab|5|3|12|0|0|0|0||
 |0094|DivaPrefab|6|-9|0|0|0|0|0||
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# マイ・ビューティフル・プレイス
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0098|StageLighting|0|9|0|0|0|0|0||
 |0098|StageLighting|1|0|0|0|0|0|0||
 |0098|StagePrefab|0|0|0|0|0|0|0||
@@ -1853,6 +2259,9 @@ Group : TODO explanation.
 |0098|DivaPrefab|9|8|0|0|0|0|0||
 |0098|DivaPrefab|10|9|0|0|0|0|0||
 |0098|DivaPrefab|11|10|0|0|0|0|0||
+# Dancing in the Moonlight
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0099|StageLighting|0|9|0|0|0|0|0||
 |0099|StageLighting|1|4|10|0|0|0|0||
 |0099|StageLighting|2|1|14|0|0|0|0||
@@ -1867,6 +2276,9 @@ Group : TODO explanation.
 |0099|StagePrefab|4|0|0|0|0|0|0||
 |0099|DivaPrefab|0|9|0|0|0|0|0||
 |0099|DivaPrefab|1|4|22|0|0|0|0||
+# 天使になっちゃった
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0100|StageLighting|0|9|0|0|0|0|0||
 |0100|StageLighting|1|2|12|0|0|0|0||
 |0100|StageLighting|2|7|22|0|0|0|0||
@@ -1883,6 +2295,12 @@ Group : TODO explanation.
 |0100|StagePrefab|4|-9|0|0|0|0|0||
 |0100|DivaPrefab|0|7|45|0|0|0|0||
 |0100|DivaPrefab|1|-9|0|0|0|0|1||
+# インフィニティ #7
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# インフィニティ #7 (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0101_2|StageLighting|0|9|0|0|0|0|0|0
 |0101_2|StageLighting|1|7|23|0|0|0|0|0
 |0101_2|StageLighting|1|6|21|0|0|0|0/1|0
@@ -1930,8 +2348,14 @@ Group : TODO explanation.
 |0101_2|StageChanger|0|6|21|0|0|0|0/1|0
 |0101_2|StageChanger|0|-9|0|0|0|0|0|0
 |0101_2|StageChanger|0|-9|0|0|0|0|0/1|0
+# ランカと Brand New Peach
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0102|StageLighting|0|0|0|0|0|0|0||
 |0102|DivaPrefab|0|0|0|0|0|0|0||
+# 小白竜【MIRROR ver.】
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0103|StageLighting|0|9|0|0|0|0|0||
 |0103|StageLighting|1|1|15|0|0|0|0||
 |0103|StageLighting|2|10|14|0|0|0|0||
@@ -1954,6 +2378,9 @@ Group : TODO explanation.
 |0103|DivaPrefab|7|8|0|0|0|0|0||
 |0103|DivaPrefab|8|10|0|0|0|0|0||
 |0103|DivaPrefab|9|9|0|0|0|0|0||
+# GIRAFFE BLUES〜Kaname Solo Requiem〜
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0104|StageLighting|0|9|0|0|0|0|0||
 |0104|StageLighting|1|10|24|0|0|0|0||
 |0104|StageLighting|2|4|27|0|0|0|0||
@@ -1967,6 +2394,9 @@ Group : TODO explanation.
 |0104|DivaPrefab|1|10|24|0|0|0|0||
 |0104|DivaPrefab|2|4|27|0|0|0|0||
 |0104|DivaPrefab|3|0|0|0|0|0|0||
+# GIRAFFE BLUES〜Kaname Solo Requiem〜 (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0104_2|StageLighting|0|9|0|0|0|0|0|0
 |0104_2|StageLighting|1|4|18|0|0|1|0|0
 |0104_2|StageLighting|2|10|22|0|0|1|0|0
@@ -1996,6 +2426,12 @@ Group : TODO explanation.
 |0104_2|DivaPrefab|4|-9|0|0|0|0|3|0
 |0104_2|DivaPrefab|5|5|24|0|0|1|3|0
 |0104_2|DivaPrefab|5|-9|0|0|0|0|3|0
+# 星間飛行～Freyja Ver.～
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# 星間飛行～Freyja Ver.～ (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0105_2|StageLighting|0|9|0|0|0|0|0|0
 |0105_2|StageLighting|1|0|0|0|0|0|0|0
 |0105_2|StagePrefab|0|9|0|0|0|0|0|0
@@ -2011,6 +2447,9 @@ Group : TODO explanation.
 |0105_2|DivaPrefab|2|1|18|0|0|2|2|0
 |0105_2|DivaPrefab|3|6|23|0|0|1|1|0
 |0105_2|DivaPrefab|4|6|23|0|0|2|2|0
+# ねこ日記【MIRROR ver.】
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0106|StageLighting|0|9|0|0|0|0|0||
 |0106|StageLighting|1|6|24|0|0|0|0||
 |0106|StageLighting|2|7|25|0|0|0|0||
@@ -2025,6 +2464,9 @@ Group : TODO explanation.
 |0106|DivaPrefab|3|-9|0|0|0|0|0||
 |0106|StageChanger|0|6|24|0|0|0|0||
 |0106|StageChanger|1|7|25|0|0|0|0||
+# …だけどベイビー！！
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0107|StageLighting|0|9|0|0|0|0|0||
 |0107|StageLighting|1|8|14|0|0|0|0||
 |0107|StageLighting|2|8|11|0|0|0|0||
@@ -2051,12 +2493,18 @@ Group : TODO explanation.
 |0107|StageChanger|1|8|14|0|0|0|0||
 |0107|StageChanger|2|8|11|0|0|0|0||
 |0107|StageChanger|3|8|0|0|0|0|0||
+# NEW FRONTIER
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0108|StageLighting|0|9|0|0|0|0|0||
 |0108|StageLighting|1|0|0|0|0|0|0||
 |0108|StagePrefab|0|9|12|0|0|0|0||
 |0108|StagePrefab|1|8|15|0|0|0|0||
 |0108|StagePrefab|2|9|0|0|0|0|0||
 |0108|StagePrefab|3|0|0|0|0|0|0||
+# 愛・おぼえていますか【MIRROR ver.】
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0109|StageLighting|0|10|29|0|0|0|0||
 |0109|StageLighting|1|10|16|0|0|0|0||
 |0109|StageLighting|2|9|0|0|0|0|0||
@@ -2072,6 +2520,9 @@ Group : TODO explanation.
 |0109|DivaPrefab|0|10|29|0|0|0|1||
 |0109|StageChanger|0|10|29|0|0|0|0||
 |0109|StageChanger|1|10|16|0|0|0|0||
+# 天使の絵の具【MIRROR ver.】
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0110|StageLighting|0|9|0|0|0|0|0||
 |0110|StageLighting|1|-9|0|0|0|0|0||
 |0110|StagePrefab|0|8|23|0|0|0|1||
@@ -2088,6 +2539,15 @@ Group : TODO explanation.
 |0110|DivaPrefab|4|-9|0|0|0|0|0||
 |0110|DivaPrefab|5|0|0|0|0|0|1||
 |0110|VoiceChanger|0|10|0|0|0|0|0||
+# 検証用譜面
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# 検証用譜面 (5 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# ワルキューレのバースデイソング
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0112|StageLighting|0|9|0|0|0|0|0||
 |0112|StageLighting|1|-9|0|0|0|0|0||
 |0112|DivaClip|0|1|0|0|0|0|0||
@@ -2105,6 +2565,12 @@ Group : TODO explanation.
 |0112|DivaPrefab|9|9|0|0|0|0|1||
 |0112|DivaPrefab|10|-9|0|0|0|0|1||
 |0112|DivaPrefab|11|1|0|0|0|0|2||
+# 比較用譜面
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# ANGEL VOICE
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0114|StageLighting|0|9|13|0|0|0|0||
 |0114|StageLighting|1|3|19|0|0|0|0||
 |0114|StageLighting|2|9|0|0|0|0|0||
@@ -2123,6 +2589,9 @@ Group : TODO explanation.
 |0114|DivaPrefab|3|9|13|0|0|0|1||
 |0114|StageChanger|0|9|13|0|0|0|0||
 |0114|StageChanger|1|3|19|0|0|0|0||
+# ドッグ・ファイター
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0115|StageLighting|0|10|18|0|0|0|0||
 |0115|StageLighting|1|6|28|0|0|0|0||
 |0115|StageLighting|2|0|0|0|0|0|0||
@@ -2134,6 +2603,9 @@ Group : TODO explanation.
 |0115|DivaPrefab|3|-9|0|0|0|0|0||
 |0115|StageChanger|0|10|18|0|0|0|0||
 |0115|StageChanger|1|6|28|0|0|0|0||
+# VOICES
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0116|StageLighting|0|9|0|0|0|0|0||
 |0116|StageLighting|1|2|20|0|0|0|0||
 |0116|StageLighting|2|7|30|0|0|0|0||
@@ -2148,6 +2620,9 @@ Group : TODO explanation.
 |0116|DivaPrefab|1|2|20|0|0|0|0||
 |0116|DivaPrefab|2|7|30|0|0|0|0||
 |0116|DivaPrefab|3|0|0|0|0|0|0||
+# LIGHT THE LIGHT
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0117|StageLighting|0|9|14|0|0|0|0||
 |0117|StageLighting|1|7|31|0|0|0|0||
 |0117|StageLighting|2|8|18|0|0|0|0||
@@ -2169,6 +2644,9 @@ Group : TODO explanation.
 |0117|DivaPrefab|2|8|18|0|0|0|0||
 |0117|DivaPrefab|3|9|0|0|0|0|0||
 |0117|DivaPrefab|4|0|0|0|0|0|0||
+# PARADE
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0118|StageLighting|0|9|18|0|0|0|0||
 |0118|StageLighting|1|3|25|0|0|0|0||
 |0118|StageLighting|2|-9|0|0|0|0|0||
@@ -2187,6 +2665,9 @@ Group : TODO explanation.
 |0118|DivaPrefab|1|9|18|0|0|0|0||
 |0118|DivaPrefab|2|9|0|0|0|0|0||
 |0118|DivaPrefab|3|3|25|0|0|0|0||
+# 未来はオンナのためにある
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0119|StageLighting|0|2|21|0|0|0|0||
 |0119|StageLighting|1|9|0|0|0|0|0||
 |0119|StageLighting|2|0|0|0|0|0|0||
@@ -2198,6 +2679,117 @@ Group : TODO explanation.
 |0119|DivaPrefab|0|2|21|0|0|0|0||
 |0119|DivaPrefab|1|9|0|0|0|0|0||
 |0119|DivaPrefab|2|0|0|0|0|0|0||
+# 未来はオンナのためにある (5 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+|0119_5|StageLighting|0|10|26|0|0|1|0|0
+|0119_5|StageLighting|1|6|38|0|0|1|0|0
+|0119_5|StageLighting|2|7|40|0|0|1|0|0
+|0119_5|StageLighting|3|4|28|0|0|1|0|0
+|0119_5|StageLighting|4|1|34|0|0|1|0|0
+|0119_5|StageLighting|5|3|29|0|0|1|0|0
+|0119_5|StageLighting|6|0|0|0|0|0|0|0
+|0119_5|CameraClip|0|1|34|0|0|1|0|0
+|0119_5|CameraClip|0|-9|0|0|0|0|0|0
+|0119_5|CameraClip|0|-9|0|0|0|0|0|0
+|0119_5|CameraClip|0|-9|0|0|0|0|0|0
+|0119_5|CameraClip|0|-9|0|0|0|0|0|0
+|0119_5|CameraClip|1|3|29|0|0|1|0|0
+|0119_5|CameraClip|1|-9|0|0|0|0|0|0
+|0119_5|CameraClip|1|-9|0|0|0|0|0|0
+|0119_5|CameraClip|1|-9|0|0|0|0|0|0
+|0119_5|CameraClip|1|-9|0|0|0|0|0|0
+|0119_5|CameraClip|2|4|28|0|0|1|0|0
+|0119_5|CameraClip|2|-9|0|0|0|0|0|0
+|0119_5|CameraClip|2|-9|0|0|0|0|0|0
+|0119_5|CameraClip|2|-9|0|0|0|0|0|0
+|0119_5|CameraClip|2|-9|0|0|0|0|0|0
+|0119_5|CameraClip|3|7|40|0|0|1|0|0
+|0119_5|CameraClip|3|-9|0|0|0|0|0|0
+|0119_5|CameraClip|3|-9|0|0|0|0|0|0
+|0119_5|CameraClip|3|-9|0|0|0|0|0|0
+|0119_5|CameraClip|3|-9|0|0|0|0|0|0
+|0119_5|CameraClip|4|6|38|0|0|1|0|0
+|0119_5|CameraClip|4|-9|0|0|0|0|0|0
+|0119_5|CameraClip|4|-9|0|0|0|0|0|0
+|0119_5|CameraClip|4|-9|0|0|0|0|0|0
+|0119_5|CameraClip|4|-9|0|0|0|0|0|0
+|0119_5|CameraClip|5|10|26|0|0|1|0|0
+|0119_5|CameraClip|5|-9|0|0|0|0|0|0
+|0119_5|CameraClip|5|-9|0|0|0|0|0|0
+|0119_5|CameraClip|5|-9|0|0|0|0|0|0
+|0119_5|CameraClip|5|-9|0|0|0|0|0|0
+|0119_5|DivaClip|0|1|34|0|0|1|0|0
+|0119_5|DivaClip|0|-9|0|0|0|0|0|0
+|0119_5|DivaClip|0|-9|0|0|0|0|0|0
+|0119_5|DivaClip|0|-9|0|0|0|0|0|0
+|0119_5|DivaClip|0|-9|0|0|0|0|0|0
+|0119_5|DivaClip|1|3|29|0|0|1|0|0
+|0119_5|DivaClip|1|-9|0|0|0|0|0|0
+|0119_5|DivaClip|1|-9|0|0|0|0|0|0
+|0119_5|DivaClip|1|-9|0|0|0|0|0|0
+|0119_5|DivaClip|1|-9|0|0|0|0|0|0
+|0119_5|DivaClip|2|4|28|0|0|1|0|0
+|0119_5|DivaClip|2|-9|0|0|0|0|0|0
+|0119_5|DivaClip|2|-9|0|0|0|0|0|0
+|0119_5|DivaClip|2|-9|0|0|0|0|0|0
+|0119_5|DivaClip|2|-9|0|0|0|0|0|0
+|0119_5|DivaClip|3|7|40|0|0|1|0|0
+|0119_5|DivaClip|3|-9|0|0|0|0|0|0
+|0119_5|DivaClip|3|-9|0|0|0|0|0|0
+|0119_5|DivaClip|3|-9|0|0|0|0|0|0
+|0119_5|DivaClip|3|-9|0|0|0|0|0|0
+|0119_5|DivaClip|4|6|38|0|0|1|0|0
+|0119_5|DivaClip|4|-9|0|0|0|0|0|0
+|0119_5|DivaClip|4|-9|0|0|0|0|0|0
+|0119_5|DivaClip|4|-9|0|0|0|0|0|0
+|0119_5|DivaClip|4|-9|0|0|0|0|0|0
+|0119_5|DivaClip|5|10|26|0|0|1|0|0
+|0119_5|DivaClip|5|-9|0|0|0|0|0|0
+|0119_5|DivaClip|5|-9|0|0|0|0|0|0
+|0119_5|DivaClip|5|-9|0|0|0|0|0|0
+|0119_5|DivaClip|5|-9|0|0|0|0|0|0
+|0119_5|StagePrefab|0|10|26|0|0|1|2|0
+|0119_5|StagePrefab|1|6|38|0|0|1|2|0
+|0119_5|StagePrefab|2|7|40|0|0|1|2|0
+|0119_5|StagePrefab|3|4|28|0|0|1|2|0
+|0119_5|StagePrefab|4|1|34|0|0|1|2|0
+|0119_5|StagePrefab|5|3|29|0|0|1|2|0
+|0119_5|StagePrefab|6|3|29|0|0|1|0|0
+|0119_5|StagePrefab|6|1|34|0|0|1|0/1|0
+|0119_5|StagePrefab|6|4|28|0|0|1|0/2|0
+|0119_5|StagePrefab|6|7|40|0|0|1|0/3|0
+|0119_5|StagePrefab|6|6|38|0|0|1|0/4|0
+|0119_5|StagePrefab|6|10|26|0|0|1|0/5|0
+|0119_5|StagePrefab|7|-9|0|0|0|0|0|0
+|0119_5|StagePrefab|8|0|0|0|0|0|1|0
+|0119_5|StagePrefab|9|9|0|0|0|0|0|0
+|0119_5|DivaPrefab|0|10|26|0|0|1|0|9
+|0119_5|DivaPrefab|1|6|38|0|0|1|0|6
+|0119_5|DivaPrefab|2|7|40|0|0|1|0|7
+|0119_5|DivaPrefab|3|1|34|0|0|1|0|0
+|0119_5|DivaPrefab|3|-9|0|0|0|0|0|0
+|0119_5|DivaPrefab|3|-9|0|0|0|0|0|0
+|0119_5|DivaPrefab|3|-9|0|0|0|0|0|0
+|0119_5|DivaPrefab|3|-9|0|0|0|0|0|0
+|0119_5|DivaPrefab|4|3|29|0|0|1|0|0
+|0119_5|DivaPrefab|4|-9|0|0|0|0|0|0
+|0119_5|DivaPrefab|4|-9|0|0|0|0|0|0
+|0119_5|DivaPrefab|4|-9|0|0|0|0|0|0
+|0119_5|DivaPrefab|4|-9|0|0|0|0|0|0
+|0119_5|DivaPrefab|5|4|28|0|0|1|0|0
+|0119_5|DivaPrefab|5|-9|0|0|0|0|0|0
+|0119_5|DivaPrefab|5|-9|0|0|0|0|0|0
+|0119_5|DivaPrefab|5|-9|0|0|0|0|0|0
+|0119_5|DivaPrefab|5|-9|0|0|0|0|0|0
+|0119_5|DivaPrefab|6|9|0|0|0|1|0|9
+|0119_5|StageChanger|0|0|0|0|0|0|0|0
+# 絶対零度θノヴァティック Another ver.
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# 絶対零度θノヴァティック Another ver. (3 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0120_3|StageLighting|0|10|17|0|0|1|0|0
 |0120_3|StageLighting|1|1|25|0|0|1|0|0
 |0120_3|StageLighting|2|0|0|0|0|0|0|0
@@ -2321,6 +2913,9 @@ Group : TODO explanation.
 |0120_3|DivaPrefab|7|9|0|0|0|0|3/7|-9
 |0120_3|DivaPrefab|7|9|0|0|0|0|3/8|-9
 |0120_3|DivaPrefab|7|9|0|0|0|0|3/10|-9
+# Merry Christmas without You
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0121|StageLighting|0|-9|0|0|0|0|0||
 |0121|StageLighting|1|9|0|0|0|0|0||
 |0121|StagePrefab|0|-9|0|0|0|0|0||
@@ -2331,11 +2926,20 @@ Group : TODO explanation.
 |0121|StagePrefab|5|9|16|0|0|0|2||
 |0121|DivaPrefab|0|-9|0|0|0|0|0||
 |0121|DivaPrefab|1|9|0|0|0|0|0||
+# ヴァージンストーリー
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# ヴァージンストーリー (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0122_2|StageLighting|0|0|0|0|0|0|0|0
 |0122_2|StagePrefab|0|0|0|0|0|0|0|0
 |0122_2|DivaPrefab|0|10|996|0|0|2|1|0
 |0122_2|DivaPrefab|1|9|999|0|0|1|2|0
 |0122_2|StageChanger|0|0|0|0|0|0|0|0
+# ルンに花咲く恋もある
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0123|StageLighting|0|9|0|0|0|0|0||
 |0123|StageLighting|1|1|24|0|0|0|0||
 |0123|StageLighting|2|8|17|0|0|0|0||
@@ -2353,6 +2957,9 @@ Group : TODO explanation.
 |0123|DivaPrefab|1|8|17|0|0|0|0||
 |0123|DivaPrefab|2|1|0|0|0|0|1||
 |0123|DivaPrefab|3|9|0|0|0|0|1||
+# HEART & SOUL
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0124|StageLighting|0|2|22|0|0|0|0||
 |0124|StageLighting|1|9|15|0|0|0|0||
 |0124|StageLighting|2|9|0|0|0|0|0||
@@ -2368,6 +2975,9 @@ Group : TODO explanation.
 |0124|DivaPrefab|0|2|22|0|0|0|0||
 |0124|DivaPrefab|1|9|15|0|0|0|1||
 |0124|DivaPrefab|2|0|0|0|0|0|0||
+# いけないボーダーライン Another ver.
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0125|StageLighting|0|2|23|0|0|1|0|0
 |0125|StageLighting|0|3|23|0|0|1|0/1|0
 |0125|StageLighting|1|0|0|0|0|0|0|0
@@ -2386,6 +2996,9 @@ Group : TODO explanation.
 |0125|DivaPrefab|0|2|23|0|0|1|0|2
 |0125|DivaPrefab|1|3|23|0|0|1|0|3
 |0125|DivaPrefab|2|9|0|0|0|0|0|9
+# いけないボーダーライン Another ver. (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0125_2|StageLighting|0|2|23|0|0|1|0|0
 |0125_2|StageLighting|0|3|23|0|0|1|0/1|0
 |0125_2|StageLighting|1|0|0|0|0|0|0|0
@@ -2404,6 +3017,9 @@ Group : TODO explanation.
 |0125_2|DivaPrefab|0|2|23|0|0|1|0|2
 |0125_2|DivaPrefab|1|3|23|0|0|1|0|3
 |0125_2|DivaPrefab|2|9|0|0|0|0|0|9
+# 僕らの戦場【MIRROR ver.】
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0126|StageLighting|0|1|27|0|0|0|0||
 |0126|StageLighting|1|4|23|0|0|0|0||
 |0126|StageLighting|2|-9|0|0|0|0|0||
@@ -2420,6 +3036,9 @@ Group : TODO explanation.
 |0126|DivaPrefab|1|4|23|0|0|0|0||
 |0126|DivaPrefab|2|-9|0|0|0|0|0||
 |0126|DivaPrefab|3|9|0|0|0|0|0||
+# 私の彼はパイロット（PartⅡ）
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0127|StageLighting|0|10|23|0|0|0|0||
 |0127|StageLighting|1|4|25|0|0|0|0||
 |0127|StageLighting|2|2|33|0|0|0|0||
@@ -2438,6 +3057,9 @@ Group : TODO explanation.
 |0127|DivaPrefab|2|2|33|0|0|0|0||
 |0127|DivaPrefab|3|9|0|0|0|0|0||
 |0127|DivaPrefab|4|0|0|0|0|0|0||
+# NEO STREAM Another ver.
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0128|StageLighting|0|1|29|0|0|0|0||
 |0128|StageLighting|1|2|25|0|0|0|0||
 |0128|StageLighting|2|3|27|0|0|0|0||
@@ -2468,6 +3090,9 @@ Group : TODO explanation.
 |0128|StageChanger|2|3|27|0|0|0|0||
 |0128|StageChanger|3|4|26|0|0|0|0||
 |0128|StageChanger|4|5|26|0|0|0|0||
+# FLASH IN THE DARK
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0129|StageLighting|0|9|20|0|0|0|0||
 |0129|StageLighting|1|9|0|0|0|0|0||
 |0129|StageLighting|2|8|22|0|0|0|0||
@@ -2482,6 +3107,9 @@ Group : TODO explanation.
 |0129|DivaPrefab|1|9|0|0|0|0|0||
 |0129|DivaPrefab|2|8|22|0|0|0|0||
 |0129|DivaPrefab|3|0|0|0|0|0|0||
+# Songbird
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0130|StageLighting|0|9|0|0|0|0|0||
 |0130|StageLighting|1|1|30|0|0|0|0||
 |0130|StageLighting|2|3|34|0|0|0|0||
@@ -2503,6 +3131,12 @@ Group : TODO explanation.
 |0130|DivaPrefab|2|6|35|0|0|0|0||
 |0130|DivaPrefab|3|3|34|0|0|0|0||
 |0130|DivaPrefab|4|0|0|0|0|0|0||
+# Dancing in the Moonlight Another ver.
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# Dancing in the Moonlight Another ver. (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0131_2|StageLighting|0|9|0|0|0|0|0|0
 |0131_2|StageLighting|1|4|24|0|0|1|1/1|0
 |0131_2|StageLighting|1|-9|0|0|0|0|1/1|0
@@ -2530,6 +3164,9 @@ Group : TODO explanation.
 |0131_2|DivaPrefab|3|10|21|0|0|1|1/1|0
 |0131_2|DivaPrefab|3|0|0|0|0|1|1|0
 |0131_2|DivaPrefab|4|0|0|0|0|2|5|0
+# SWEET FANTASY
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0132|StageLighting|0|5|25|0|0|0|0||
 |0132|StageLighting|1|-9|0|0|0|0|0||
 |0132|StageLighting|2|9|0|0|0|0|0||
@@ -2549,6 +3186,9 @@ Group : TODO explanation.
 |0132|DivaPrefab|2|-9|0|0|0|0|0||
 |0132|DivaPrefab|3|9|0|0|0|0|1||
 |0132|DivaPrefab|4|9|0|0|0|0|0||
+# 君に届け→
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0133|StageLighting|0|8|25|0|0|0|0||
 |0133|StageLighting|1|3|31|0|0|0|0||
 |0133|StageLighting|2|0|0|0|0|0|0||
@@ -2560,6 +3200,12 @@ Group : TODO explanation.
 |0133|StagePrefab|5|-9|0|0|0|0|0||
 |0133|DivaPrefab|0|-9|0|0|0|0|0||
 |0133|DivaPrefab|1|9|0|0|0|0|0||
+# ライオン【MIRROR ver.】
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# ライオン【MIRROR ver.】 (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0134_2|StageLighting|0|7|36|0|0|1|0|0
 |0134_2|StageLighting|0|6|34|0|0|2|0/1|0
 |0134_2|StageLighting|1|0|0|0|0|0|0|0
@@ -2653,6 +3299,9 @@ Group : TODO explanation.
 |0134_2|DivaPrefab|10|0|0|0|0|0|2|-9
 |0134_2|DivaPrefab|11|0|0|0|0|2|3|-9
 |0134_2|DivaPrefab|11|0|0|0|0|0|3|-9
+# ユニバーサル・バニー【MIRROR ver.】
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0135|StageLighting|0|7|37|0|0|0|0||
 |0135|StageLighting|1|7|38|0|0|0|0||
 |0135|StageLighting|2|9|0|0|0|0|0||
@@ -2672,6 +3321,9 @@ Group : TODO explanation.
 |0135|DivaPrefab|1|7|37|0|0|0|1||
 |0135|DivaPrefab|2|7|38|0|0|0|1||
 |0135|DivaPrefab|3|9|0|0|0|0|0||
+# SUNSET BEACH【MIRROR ver.】
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0136|StageLighting|0|9|0|0|0|0|0||
 |0136|StageLighting|1|10|24|0|0|0|0||
 |0136|StageLighting|2|4|27|0|0|0|0||
@@ -2685,6 +3337,9 @@ Group : TODO explanation.
 |0136|DivaPrefab|1|10|24|0|0|0|0||
 |0136|DivaPrefab|2|4|27|0|0|0|0||
 |0136|DivaPrefab|3|0|0|0|0|0|0||
+# ノーザンクロス【MIRROR ver.】
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0137|StageLighting|0|9|0|0|0|0|0||
 |0137|StageLighting|1|0|0|0|0|0|0||
 |0137|StagePrefab|0|9|0|0|0|0|0||
@@ -2695,6 +3350,191 @@ Group : TODO explanation.
 |0137|DivaPrefab|1|7|39|0|0|0|0||
 |0137|DivaPrefab|2|2|27|0|0|0|0||
 |0137|DivaPrefab|3|0|0|0|0|0|0||
+# ワルキューレはあきらめない
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# ワルキューレはあきらめない (5 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+|0138_5|StageLighting|0|9|0|0|0|0|0|0
+|0138_5|StageLighting|1|2|31|0|0|1|1|0
+|0138_5|StageLighting|2|1|36|0|0|1|1|0
+|0138_5|StageLighting|3|5|32|0|0|1|1|0
+|0138_5|StageLighting|4|4|33|0|0|1|1|0
+|0138_5|StageLighting|5|3|32|0|0|1|1|0
+|0138_5|StageLighting|6|-9|0|0|0|0|1/1|0
+|0138_5|CameraClip|0|1|36|0|0|1|0|0
+|0138_5|CameraClip|0|-9|0|0|0|0|0|0
+|0138_5|CameraClip|0|-9|0|0|0|0|0|0
+|0138_5|CameraClip|0|-9|0|0|0|0|0|0
+|0138_5|CameraClip|0|-9|0|0|0|0|0|0
+|0138_5|CameraClip|1|2|31|0|0|1|0|0
+|0138_5|CameraClip|1|-9|0|0|0|0|0|0
+|0138_5|CameraClip|1|-9|0|0|0|0|0|0
+|0138_5|CameraClip|1|-9|0|0|0|0|0|0
+|0138_5|CameraClip|1|-9|0|0|0|0|0|0
+|0138_5|CameraClip|2|5|32|0|0|1|0|0
+|0138_5|CameraClip|2|-9|0|0|0|0|0|0
+|0138_5|CameraClip|2|-9|0|0|0|0|0|0
+|0138_5|CameraClip|2|-9|0|0|0|0|0|0
+|0138_5|CameraClip|2|-9|0|0|0|0|0|0
+|0138_5|CameraClip|3|4|33|0|0|1|0|0
+|0138_5|CameraClip|3|-9|0|0|0|0|0|0
+|0138_5|CameraClip|3|-9|0|0|0|0|0|0
+|0138_5|CameraClip|3|-9|0|0|0|0|0|0
+|0138_5|CameraClip|3|-9|0|0|0|0|0|0
+|0138_5|CameraClip|4|3|32|0|0|1|0|0
+|0138_5|CameraClip|4|-9|0|0|0|0|0|0
+|0138_5|CameraClip|4|-9|0|0|0|0|0|0
+|0138_5|CameraClip|4|-9|0|0|0|0|0|0
+|0138_5|CameraClip|4|-9|0|0|0|0|0|0
+|0138_5|DivaClip|0|1|36|0|0|1|0|0
+|0138_5|DivaClip|0|-9|0|0|0|0|0|0
+|0138_5|DivaClip|0|-9|0|0|0|0|0|0
+|0138_5|DivaClip|0|-9|0|0|0|0|0|0
+|0138_5|DivaClip|0|-9|0|0|0|0|0|0
+|0138_5|DivaClip|1|2|31|0|0|1|0|0
+|0138_5|DivaClip|1|-9|0|0|0|0|0|0
+|0138_5|DivaClip|1|-9|0|0|0|0|0|0
+|0138_5|DivaClip|1|-9|0|0|0|0|0|0
+|0138_5|DivaClip|1|-9|0|0|0|0|0|0
+|0138_5|DivaClip|2|5|32|0|0|1|0|0
+|0138_5|DivaClip|2|-9|0|0|0|0|0|0
+|0138_5|DivaClip|2|-9|0|0|0|0|0|0
+|0138_5|DivaClip|2|-9|0|0|0|0|0|0
+|0138_5|DivaClip|2|-9|0|0|0|0|0|0
+|0138_5|DivaClip|3|4|33|0|0|1|0|0
+|0138_5|DivaClip|3|-9|0|0|0|0|0|0
+|0138_5|DivaClip|3|-9|0|0|0|0|0|0
+|0138_5|DivaClip|3|-9|0|0|0|0|0|0
+|0138_5|DivaClip|3|-9|0|0|0|0|0|0
+|0138_5|DivaClip|4|3|32|0|0|1|0|0
+|0138_5|DivaClip|4|-9|0|0|0|0|0|0
+|0138_5|DivaClip|4|-9|0|0|0|0|0|0
+|0138_5|DivaClip|4|-9|0|0|0|0|0|0
+|0138_5|DivaClip|4|-9|0|0|0|0|0|0
+|0138_5|StagePrefab|0|0|0|0|0|0|0|0
+|0138_5|StagePrefab|1|9|0|0|0|0|1|0
+|0138_5|StagePrefab|2|2|31|0|0|1|2|0
+|0138_5|StagePrefab|3|1|36|0|0|1|2|0
+|0138_5|StagePrefab|4|2|31|0|0|1|2|0
+|0138_5|StagePrefab|5|5|32|0|0|1|2|0
+|0138_5|StagePrefab|6|4|33|0|0|1|2|0
+|0138_5|StagePrefab|7|3|32|0|0|1|2|0
+|0138_5|StagePrefab|8|-9|0|0|0|0|2/1|0
+|0138_5|DivaPrefab|0|9|0|0|0|0|0|0
+|0138_5|DivaPrefab|1|2|31|0|0|1|1|0
+|0138_5|DivaPrefab|2|1|36|0|0|1|2|0
+|0138_5|DivaPrefab|3|5|32|0|0|1|3|0
+|0138_5|DivaPrefab|4|4|33|0|0|1|4|0
+|0138_5|DivaPrefab|5|3|32|0|0|1|5|0
+|0138_5|DivaPrefab|6|2|0|0|0|1|1|0
+|0138_5|DivaPrefab|7|1|0|0|0|1|2|0
+|0138_5|DivaPrefab|8|5|0|0|0|1|3|0
+|0138_5|DivaPrefab|9|4|0|0|0|1|4|0
+|0138_5|DivaPrefab|10|3|0|0|0|1|5|0
+|0138_5|DivaPrefab|11|6|0|0|0|1|6|0
+|0138_5|DivaPrefab|12|7|0|0|0|1|7|0
+|0138_5|DivaPrefab|13|8|0|0|0|1|8|0
+|0138_5|DivaPrefab|14|10|0|0|0|1|9|0
+|0138_5|DivaPrefab|15|2|0|0|0|0|1|0
+|0138_5|DivaPrefab|16|1|0|0|0|0|2|0
+|0138_5|DivaPrefab|17|5|0|0|0|0|3|0
+|0138_5|DivaPrefab|18|4|0|0|0|0|4|0
+|0138_5|DivaPrefab|19|3|0|0|0|0|5|0
+|0138_5|DivaPrefab|20|6|0|0|0|0|6|0
+|0138_5|DivaPrefab|21|7|0|0|0|0|7|0
+|0138_5|DivaPrefab|22|8|0|0|0|0|8|0
+|0138_5|DivaPrefab|23|10|0|0|0|0|9|0
+# 唇の凍傷
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# 唇の凍傷 (5 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+|0139_5|StageLighting|0|1|38|0|0|0|0/1|0
+|0139_5|StageLighting|0|2|34|0|0|0|0/2|0
+|0139_5|StageLighting|0|3|35|0|0|0|0/3|0
+|0139_5|StageLighting|0|4|35|0|0|0|0/4|0
+|0139_5|StageLighting|0|5|33|0|0|0|0/5|0
+|0139_5|StageLighting|1|-9|0|0|0|0|0|0
+|0139_5|StageLighting|2|9|0|0|0|0|0|0
+|0139_5|CameraClip|0|4|35|0|0|1|0|0
+|0139_5|CameraClip|0|-9|0|0|0|0|0|0
+|0139_5|CameraClip|0|-9|0|0|0|0|0|0
+|0139_5|CameraClip|0|-9|0|0|0|0|0|0
+|0139_5|CameraClip|0|-9|0|0|0|0|0|0
+|0139_5|CameraClip|1|5|33|0|0|1|0|0
+|0139_5|CameraClip|1|-9|0|0|0|0|0|0
+|0139_5|CameraClip|1|-9|0|0|0|0|0|0
+|0139_5|CameraClip|1|-9|0|0|0|0|0|0
+|0139_5|CameraClip|1|-9|0|0|0|0|0|0
+|0139_5|CameraClip|2|3|35|0|0|1|0|0
+|0139_5|CameraClip|2|-9|0|0|0|0|0|0
+|0139_5|CameraClip|2|-9|0|0|0|0|0|0
+|0139_5|CameraClip|2|-9|0|0|0|0|0|0
+|0139_5|CameraClip|2|-9|0|0|0|0|0|0
+|0139_5|CameraClip|3|1|38|0|0|1|0|0
+|0139_5|CameraClip|3|-9|0|0|0|0|0|0
+|0139_5|CameraClip|3|-9|0|0|0|0|0|0
+|0139_5|CameraClip|3|-9|0|0|0|0|0|0
+|0139_5|CameraClip|3|-9|0|0|0|0|0|0
+|0139_5|CameraClip|4|2|34|0|0|1|0|0
+|0139_5|CameraClip|4|-9|0|0|0|0|0|0
+|0139_5|CameraClip|4|-9|0|0|0|0|0|0
+|0139_5|CameraClip|4|-9|0|0|0|0|0|0
+|0139_5|CameraClip|4|-9|0|0|0|0|0|0
+|0139_5|DivaClip|0|4|35|0|0|1|0|0
+|0139_5|DivaClip|0|-9|0|0|0|0|0|0
+|0139_5|DivaClip|0|-9|0|0|0|0|0|0
+|0139_5|DivaClip|0|-9|0|0|0|0|0|0
+|0139_5|DivaClip|0|-9|0|0|0|0|0|0
+|0139_5|DivaClip|1|5|33|0|0|1|0|0
+|0139_5|DivaClip|1|-9|0|0|0|0|0|0
+|0139_5|DivaClip|1|-9|0|0|0|0|0|0
+|0139_5|DivaClip|1|-9|0|0|0|0|0|0
+|0139_5|DivaClip|1|-9|0|0|0|0|0|0
+|0139_5|DivaClip|2|3|35|0|0|1|0|0
+|0139_5|DivaClip|2|-9|0|0|0|0|0|0
+|0139_5|DivaClip|2|-9|0|0|0|0|0|0
+|0139_5|DivaClip|2|-9|0|0|0|0|0|0
+|0139_5|DivaClip|2|-9|0|0|0|0|0|0
+|0139_5|DivaClip|3|1|38|0|0|1|0|0
+|0139_5|DivaClip|3|-9|0|0|0|0|0|0
+|0139_5|DivaClip|3|-9|0|0|0|0|0|0
+|0139_5|DivaClip|3|-9|0|0|0|0|0|0
+|0139_5|DivaClip|3|-9|0|0|0|0|0|0
+|0139_5|DivaClip|4|2|34|0|0|1|0|0
+|0139_5|DivaClip|4|-9|0|0|0|0|0|0
+|0139_5|DivaClip|4|-9|0|0|0|0|0|0
+|0139_5|DivaClip|4|-9|0|0|0|0|0|0
+|0139_5|DivaClip|4|-9|0|0|0|0|0|0
+|0139_5|StagePrefab|0|1|38|0|0|1|2/1|0
+|0139_5|StagePrefab|0|2|34|0|0|1|2/2|0
+|0139_5|StagePrefab|0|3|35|0|0|1|2/3|0
+|0139_5|StagePrefab|0|4|35|0|0|1|2/4|0
+|0139_5|StagePrefab|0|5|33|0|0|1|2/5|0
+|0139_5|StagePrefab|1|1|38|0|0|1|1/1|0
+|0139_5|StagePrefab|1|2|34|0|0|1|1/2|0
+|0139_5|StagePrefab|1|3|35|0|0|1|1/3|0
+|0139_5|StagePrefab|1|4|35|0|0|1|1/4|0
+|0139_5|StagePrefab|1|5|33|0|0|1|1/5|0
+|0139_5|StagePrefab|2|9|0|0|0|0|1|0
+|0139_5|StagePrefab|3|-9|0|0|0|0|1|0
+|0139_5|StagePrefab|4|0|0|0|0|0|0|0
+|0139_5|DivaPrefab|0|0|0|0|0|2|1|0
+|0139_5|DivaPrefab|1|1|38|0|0|1|2/1|0
+|0139_5|DivaPrefab|1|2|34|0|0|1|2/2|0
+|0139_5|DivaPrefab|1|3|35|0|0|1|2/3|0
+|0139_5|DivaPrefab|1|4|35|0|0|1|2/4|0
+|0139_5|DivaPrefab|1|5|33|0|0|1|2/5|0
+|0139_5|DivaPrefab|2|0|0|0|0|1|2|0
+|0139_5|DivaPrefab|3|0|0|0|0|3|3|0
+|0139_5|DivaPrefab|4|0|0|0|0|4|4|0
+|0139_5|DivaPrefab|5|0|0|0|0|5|5|0
+# Glow in the dark
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0140|StageLighting|0|2|28|0|0|0|0||
 |0140|StageLighting|1|4|29|0|0|0|0||
 |0140|StageLighting|2|5|28|0|0|0|0||
@@ -2742,6 +3582,9 @@ Group : TODO explanation.
 |0140|DivaPrefab|14|8|0|0|0|0|0||
 |0140|DivaPrefab|15|9|0|0|0|0|0||
 |0140|DivaPrefab|16|10|0|0|0|0|0||
+# 時の迷宮
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0141|StageLighting|0|9|0|0|0|0|0||
 |0141|StageLighting|1|6|42|0|0|0|0||
 |0141|StageLighting|2|7|43|0|0|0|0||
@@ -2757,6 +3600,12 @@ Group : TODO explanation.
 |0141|DivaPrefab|1|6|42|0|0|0|0||
 |0141|DivaPrefab|2|7|43|0|0|0|0||
 |0141|DivaPrefab|3|-9|0|0|0|0|0||
+# ランナー -デュエット・バージョン-
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# ランナー -デュエット・バージョン- (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0142_2|StageLighting|0|10|25|0|0|1|0|0
 |0142_2|StageLighting|0|9|21|0|0|1|0/1|0
 |0142_2|StageLighting|1|0|0|0|0|0|0|0
@@ -2801,6 +3650,9 @@ Group : TODO explanation.
 |0142_2|DivaPrefab|11|9|0|0|0|0|1|0
 |0142_2|DivaPrefab|12|8|0|0|0|2|1|0
 |0142_2|DivaPrefab|12|9|0|0|0|0|1|0
+# ROCK'N'ROLL FIRE
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0143|StageLighting|0|9|22|0|0|0|0||
 |0143|StageLighting|1|8|24|0|0|0|0||
 |0143|StageLighting|2|0|0|0|0|0|0||
@@ -2819,6 +3671,9 @@ Group : TODO explanation.
 |0143|DivaPrefab|3|8|24|0|0|0|0||
 |0143|DivaPrefab|4|-9|0|0|0|0|0||
 |0143|DivaPrefab|5|0|0|0|0|0|1||
+# ダイナム超合金
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0144|StageLighting|0|9|0|0|0|0|0||
 |0144|StageLighting|1|6|40|0|0|0|0||
 |0144|StageLighting|2|0|0|0|0|0|0||
@@ -2831,6 +3686,9 @@ Group : TODO explanation.
 |0144|DivaPrefab|0|-9|0|0|0|0|0||
 |0144|DivaPrefab|1|9|0|0|0|0|0||
 |0144|DivaPrefab|2|6|40|0|0|0|1||
+# HELLO
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0145|StageLighting|0|9|23|0|0|0|0||
 |0145|StageLighting|1|9|0|0|0|0|0||
 |0145|StageLighting|2|0|0|0|0|0|0||
@@ -2842,6 +3700,9 @@ Group : TODO explanation.
 |0145|StagePrefab|3|0|0|0|0|0|1||
 |0145|DivaPrefab|0|-9|0|0|0|0|0||
 |0145|DivaPrefab|1|9|0|0|0|0|0||
+# What 'bout my star? @Formo
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0146|StageLighting|0|7|41|0|0|0|0||
 |0146|StageLighting|1|6|39|0|0|0|0||
 |0146|StageLighting|2|0|0|0|0|0|0||
@@ -2858,6 +3719,9 @@ Group : TODO explanation.
 |0146|DivaPrefab|1|6|39|0|0|0|0||
 |0146|DivaPrefab|2|-9|0|0|0|0|0||
 |0146|DivaPrefab|3|9|0|0|0|0|0||
+# WANNA BE AN ANGEL
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0147|StageLighting|0|7|42|0|0|0|0||
 |0147|StageLighting|1|6|41|0|0|0|0||
 |0147|StageLighting|2|0|0|0|0|0|0||
@@ -2878,6 +3742,9 @@ Group : TODO explanation.
 |0147|DivaPrefab|3|6|41|0|0|0|0||
 |0147|DivaPrefab|4|-9|0|0|0|0|0||
 |0147|DivaPrefab|5|9|0|0|0|0|0||
+# 恋のマホウ
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0148|StageLighting|0|9|25|0|0|0|0||
 |0148|StageLighting|1|8|26|0|0|0|0||
 |0148|StageLighting|2|0|0|0|0|0|0||
@@ -2900,6 +3767,9 @@ Group : TODO explanation.
 |0148|DivaPrefab|2|8|0|0|0|0|1||
 |0148|DivaPrefab|3|8|26|0|0|0|2||
 |0148|DivaPrefab|4|9|25|0|0|0|1||
+# 会えないとき
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0149|StageLighting|0|7|44|0|0|0|0||
 |0149|StageLighting|1|7|0|0|0|0|0||
 |0149|StageLighting|2|0|0|0|0|0|0||
@@ -2919,6 +3789,9 @@ Group : TODO explanation.
 |0149|DivaPrefab|2|-9|0|0|0|0|1||
 |0149|DivaPrefab|3|7|0|0|0|0|0||
 |0149|DivaPrefab|4|-9|0|0|0|0|0||
+# NEVER SAY DIE
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0150|StageLighting|0|9|26|0|0|0|0||
 |0150|StageLighting|1|9|0|0|0|0|0||
 |0150|StageLighting|2|-9|0|0|0|0|0||
@@ -2932,9 +3805,18 @@ Group : TODO explanation.
 |0150|DivaPrefab|0|9|26|0|0|0|0||
 |0150|DivaPrefab|1|9|0|0|0|0|0||
 |0150|DivaPrefab|2|-9|0|0|0|0|0||
+# PILLOW DREAM
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# スターライト納豆
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0152|StageLighting|0|0|0|0|0|0|0||
 |0152|StagePrefab|0|6|44|0|0|0|0||
 |0152|DivaPrefab|0|0|0|0|0|0|0||
+# つらみ現在進行形
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0153|StageLighting|0|9|0|0|0|0|0||
 |0153|StageLighting|1|0|0|0|0|0|0||
 |0153|StagePrefab|0|9|0|0|0|0|0||
@@ -2942,6 +3824,15 @@ Group : TODO explanation.
 |0153|DivaPrefab|0|0|0|0|0|0|0||
 |0153|DivaPrefab|1|9|0|0|0|0|1||
 |0153|DivaPrefab|2|-9|0|0|0|0|1||
+# 1・2・3・4・5・6・7 NIGHTS
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# 0-G Love【MIRROR ver.】
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# シルバームーン・レッドムーン【MIRROR ver.】
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0156|StageLighting|0|0|0|0|0|0|0||
 |0156|StagePrefab|0|4|32|0|0|0|1||
 |0156|StagePrefab|1|4|32|0|0|0|0||
@@ -2951,6 +3842,9 @@ Group : TODO explanation.
 |0156|StagePrefab|5|9|0|0|0|0|0||
 |0156|DivaPrefab|0|-9|0|0|0|0|0||
 |0156|DivaPrefab|1|9|0|0|0|0|0||
+# Glow in the dark（高難度ver.）
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0157|StageLighting|0|2|28|0|0|0|0||
 |0157|StageLighting|1|4|29|0|0|0|0||
 |0157|StageLighting|2|5|28|0|0|0|0||
@@ -2998,6 +3892,12 @@ Group : TODO explanation.
 |0157|DivaPrefab|14|8|0|0|0|0|0||
 |0157|DivaPrefab|15|9|0|0|0|0|0||
 |0157|DivaPrefab|16|10|0|0|0|0|0||
+# サヨナラノツバサ 〜 the end of triangle
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# サヨナラノツバサ 〜 the end of triangle (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0158_2|StageLighting|0|9|0|0|0|0|0|0
 |0158_2|StageLighting|1|0|0|0|0|0|0|0
 |0158_2|StagePrefab|0|0|0|0|0|0|0|0
@@ -3006,10 +3906,18 @@ Group : TODO explanation.
 |0158_2|StagePrefab|1|0|0|0|0|0|0|0
 |0158_2|DivaPrefab|0|9|0|0|0|0|0|0
 |0158_2|DivaPrefab|0|0|0|0|0|0|0|0
+# いけないボーダーライン
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+# いけないボーダーライン (2 divas)
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0159_2|StageLighting|0|0|0|0|0|0|0|0
 |0159_2|StagePrefab|0|0|0|0|0|0|0|0
 |0159_2|StagePrefab|1|9|0|0|0|0|1|0
 |0159_2|DivaPrefab|0|9|0|0|0|0|0|9
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
 |0999|StageLighting|0|9|0|0|0|0|0||
 |0999|StageLighting|1|0|0|0|0|0|0||
 |0999|StagePrefab|0|2|2|0|0|0|0||
