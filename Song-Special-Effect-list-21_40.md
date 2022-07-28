@@ -550,3 +550,22 @@
 |0039_2|DivaPrefab|0|5|18|0|0|1|0|0
 |0039_2|DivaPrefab|0|-9|0|0|0|0|0|0
 |0039_2|DivaPrefab|1|0|0|0|0|1|0|0
+
+# 0-G Love
+|Song|Type|Id|Diva|Costume|Valkyrie|Pilot|Position|Group|AttachToDiva|
+|---|---|---|---|---|---|---|---|---|---|
+|0040|StageLighting|0|9|0|0|0|0|0||
+|0040|StageLighting|1|0|0|0|0|0|0||
+|0040|StagePrefab|0|10|5|0|0|0|0||
+|0040|StagePrefab|1|9|0|0|0|0|0||
+|0040|StagePrefab|2|0|0|0|0|0|0||
+|0040|DivaPrefab|0|1|0|0|0|0|0||
+|0040|DivaPrefab|1|2|0|0|0|0|0||
+|0040|DivaPrefab|2|3|0|0|0|0|0||
+|0040|DivaPrefab|3|4|0|0|0|0|0||
+|0040|DivaPrefab|4|5|0|0|0|0|0||
+|0040|DivaPrefab|5|6|0|0|0|0|0||
+|0040|DivaPrefab|6|7|0|0|0|0|0||
+|0040|DivaPrefab|7|8|0|0|0|0|0||
+|0040|DivaPrefab|8|10|0|0|0|0|0||
+|0040|DivaPrefab|9|9|0|0|0|0|0||
