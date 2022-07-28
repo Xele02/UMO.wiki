@@ -12,7 +12,7 @@ Types are :
 
 Group : TODO explanation.
 
-* [Songs 1 to 20](Song-Specia* l-Effect-list-1_20)
+* [Songs 1 to 20](Song-Special-Effect-list-1_20)
 * [Songs 21 to 40](Song-Special-Effect-list-21_40)
 * [Songs 41 to 60](Song-Special-Effect-list-41_60)
 * [Songs 61 to 80](Song-Special-Effect-list-61_80)
