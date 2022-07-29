@@ -10,7 +10,9 @@ Types are :
 * VoiceChanger : Change the voice in the intro
 * StageChanger : Change the stage completely
 
-Group : Format A/B. For each type, each id "A" represent a group. the first valid group is used. A group is valid if each of it's different id "B" is valid (AND operator). If there is multiple same B value, one should be valid (OR operator)
+Group : Filtered by resource type.
+* If group is only a number : The first resource of a group which match the condition is used.
+* If group is in the form A/B : Id "A" represent a group. The first group that match the condition is used. A group is valid if one of it's different id "B" is valid (OR operator). If there is multiple same B value, all should be valid (AND operator).
 
 Empty values are ignored. Negative value for costume or diva means it's all divas/costume except this one.
 
