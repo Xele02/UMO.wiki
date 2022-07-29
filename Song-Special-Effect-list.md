@@ -1,5 +1,5 @@
 List of Diva, Costume, Valkyrie and Pilot to use to enable special effect on the song. Position refer to the position of the diva in the group. Positions in diva selection menu are 4 2 1 3 5.
-sd# 
+
 Types are :
 * MikeReplace : Replace the mike
 * StageLighting : Replace or add lights on the stage
@@ -10,9 +10,9 @@ Types are :
 * VoiceChanger : Change the voice in the intro
 * StageChanger : Change the stage completely
 
-Group : TODO explanation.
+Group : Format A/B. For each type, each id "A" represent a group. the first valid group is used. A group is valid if each of it's different id "B" is valid (AND operator). If there is multiple same B value, one should be valid (OR operator)
 
-Values of 0 are ignored. Negative value for costume or diva means it's all divas/costume except this one
+Empty values are ignored. Negative value for costume or diva means it's all divas/costume except this one.
 
 * [Songs 1 to 20](Song-Special-Effect-list-1_20)
 * [Songs 21 to 40](Song-Special-Effect-list-21_40)
