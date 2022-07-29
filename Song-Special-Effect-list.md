@@ -12,7 +12,7 @@ Types are :
 
 Group : Filtered by resource type.
 * If group is only a number : The first resource of a group which match the condition is used.
-* If group is in the form A/B : Id "A" represent a group. The first group that match the condition is used. A group is valid if one of it's different id "B" is valid (OR operator). If there is multiple same B value, all should be valid (AND operator).
+* If group is in the form A/B : Id "A" represent a group. The first group that match the condition is used. A group is valid if one of its different id "B" is valid (OR operator). If there is multiple same B value, all should be valid (AND operator).
 
 Empty values are ignored. Negative value for costume or diva means it's all divas/costume except this one.
 
