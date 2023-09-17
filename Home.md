@@ -10,6 +10,7 @@
 
 * Code
 * [Files structure](Files-structure)
+* [Ghidra help](ghidra-help)
 
 # How To
 
