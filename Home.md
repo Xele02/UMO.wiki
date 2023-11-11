@@ -15,5 +15,5 @@
 # How To
 
 * [Dump exchange with server](Dump-server-exchange)
-* [Install on PC using Unity Editor](install-pc_edtior)
+* [Install on PC using Unity Editor](install-pc-editor)
 * [Install on Android](install-android)
