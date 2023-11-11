@@ -1,11 +1,17 @@
 # Requirement
 
 * The game data dump with android and db directories. You can download it here : https://drive.google.com/file/d/1DkJTZTH7w4zVNdJGkZZZeSwrPAi-MqTx/view?usp=drive_link
+* Also this archive : https://drive.google.com/file/d/1AVh205ldMWKijHWwbE-M1FN8d0kg0w-6/view?usp=drive_link
 * Unity Editor version 2018.4.23f1 or 2018.4.24f1 : https://unity.com/releases/editor/whats-new/2018.4.23
   * **For linux user** : FFMpeg installed to convert movies. If not installed, check "Disable movies" in the options.
 
 # Installation
 * Clone the project or extract the release zip (If you extract the zip on a older installation, remove the Unity directory before doing so).
+* Extract the game data dump UtaMacrossDataArchive.zip.
+* Extract UtaMacrossDataArchivePCPatch.zip an copy the db directory into the data directory of the game datadump, so you have android and db directory like that : 
+
+![image](https://github.com/Xele02/UMO/assets/2817631/1035d499-624c-4f00-809b-51f3ed9a363d)
+
 * For automatic game data detection, you can copy android and db directory from the game dump into Tools/Data/
 * Launch Unity Hub and add the Project : Open > Add Project From Disk. Browse to the Unity Directory.
 
