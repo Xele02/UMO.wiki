@@ -16,6 +16,10 @@ Thn for the data, use one of this method.
 ## Method 2 (If you can't access directly to theandroid directory)
 
 * Download one zip of the UMOServer (linux or windows) from the release page.
+* Extract the game data dump UtaMacrossDataArchive.zip.
+* Extract UtaMacrossDataArchivePCPatch.zip (from https://drive.google.com/file/d/1AVh205ldMWKijHWwbE-M1FN8d0kg0w-6/view?usp=drive_link) an copy the db directory into the data directory of the game datadump, so you have android and db directory like that : 
+
+![image](https://github.com/Xele02/UMO/assets/2817631/1035d499-624c-4f00-809b-51f3ed9a363d)
 * Run the game, the first time, it will need to download the game datas. Whenever it is the case, a popup will open telling you to run the server on a pc on the local network. To do so :
   * Run the UMO Server executabe.
   * In the input box on top, copy the path where you put the original game data (the directory containing android & db directory)
