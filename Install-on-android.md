@@ -1,6 +1,8 @@
 # Requirement
 
-* The game data dump with android and db directories. You can download it here : https://drive.google.com/file/d/1DkJTZTH7w4zVNdJGkZZZeSwrPAi-MqTx/view?usp=drive_link
+* The game data dump with android and db directories. You can download it here :
+  * Google drive : https://drive.google.com/file/d/1DkJTZTH7w4zVNdJGkZZZeSwrPAi-MqTx/view?usp=drive_link
+  * Torrent : https://www.xele.org/UMO_ZipFiles.torrent
 * **Android** : a phone compatible with Arm7 apk. Some emulator or x86 phone can possibly run it too if they use libhoudini.
 
 # Installation
