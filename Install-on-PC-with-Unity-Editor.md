@@ -1,7 +1,11 @@
 # Requirement
 
-* The game data dump with android and db directories. You can download it here : https://drive.google.com/file/d/1DkJTZTH7w4zVNdJGkZZZeSwrPAi-MqTx/view?usp=drive_link
-* Also this archive : https://drive.google.com/file/d/1AVh205ldMWKijHWwbE-M1FN8d0kg0w-6/view?usp=drive_link
+* The game data dump with android and db directories. You can download it here :
+  * Google Drive : https://drive.google.com/file/d/1DkJTZTH7w4zVNdJGkZZZeSwrPAi-MqTx/view?usp=drive_link
+  * Torrent : https://www.xele.org/UMO_ZipFiles.torrent
+* Also this archive : 
+  * Google Drive : https://drive.google.com/file/d/1AVh205ldMWKijHWwbE-M1FN8d0kg0w-6/view?usp=drive_link
+  * Torrent, same as above : https://www.xele.org/UMO_ZipFiles.torrent
 * Unity Editor version 2018.4.23f1 or 2018.4.24f1 : https://unity.com/releases/editor/whats-new/2018.4.23
   * **For linux user** : FFMpeg installed to convert movies. If not installed, check "Disable movies" in the options.
 
