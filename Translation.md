@@ -39,7 +39,7 @@ Instead of waiting a release to test your translation, you can use the files dir
 
 ![image](https://github.com/user-attachments/assets/1d1cf776-af2f-4bc2-8e52-a66b9ef0a2f1)
 
-* Launch the game. In the UMO Options, check the option : "Debug : Use local translation files". Then launch the game like always. Don't forget to disabl the option when you're done.
+* Launch the game. In the UMO Options, check the option : "Debug : Use local translation files". Then launch the game like always. Don't forget to disable the option when you're done.
 
 ![image](https://github.com/user-attachments/assets/efe4f46e-5be5-4d28-8f0c-65506c708737)
 
