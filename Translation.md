@@ -1,0 +1,50 @@
+UtaMacross was initially only avaiable in japanese. Since we can modify the game in UMO, a translation is being worked on.
+
+# How to help translating texts
+
+The project use [Weblate](https://docs.weblate.org/fr/weblate-5.6/index.html#) as a community tool so everyone can help. The tool is available here : https://umo-translate.xele.org/ .
+
+## Gain access to translate
+
+You can browse the project without an account, but if you want to help to translate, you'll need to create one.
+
+## Available language
+
+There is currently a few language available. If you want to translate in another language, join the UMO discord and ask there so we can add it.
+
+## Organisation of texts
+
+Texts are separated in multiple sub projects.
+
+* Code/stringliterals : This are texts which were directly set in the code. Usually nothing very important.
+* Database : All those sub projects are the important texts of the game. The name are usually self explaining.
+* Assets : Those are the texts that are directly set in images. There is a screenshot of the original image in-game. Be sure to check it because the japanese source can be wrong. These texts will then be reconverted to image.
+
+## Test of your translation
+
+Instead of waiting a release to test your translation, you can use the files directly :
+
+* Get the archive from the translation git here : https://github.com/Xele02/UMO-translation/archive/refs/heads/weblate.zip
+* Extract the zip file.
+* On weblate : 
+  * Go in the project/language where you were you have made modification. (ie UMO/Code/StringLiterals/English
+  * Select File > Download translation. This will download file .po file.
+
+![image](https://github.com/user-attachments/assets/c651a5f4-a5c3-4e09-92ac-c5b8047126ce)
+
+* Take the downloaded file and move it in the extracted directory, overriding the original corresponding of your language. You'll need to rename it the the name is the same.
+* On PC or on your phone, go into the save directory (chck https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html to find the one for your system. The package name is UtaMacross on pc, or com.UtaMacrossOffline.UtaMacrossOffline)
+* In the directory where you have prefs.json, data, ... , create a directory **Localization** .
+* Copy inside it the directories extracted before : 
+
+![image](https://github.com/user-attachments/assets/1d1cf776-af2f-4bc2-8e52-a66b9ef0a2f1)
+
+* Launch the game. In the UMO Options, check the option : "Debug : Use local translation files". Then launch the game like always. Don't forget to disabl the option when you're done.
+
+![image](https://github.com/user-attachments/assets/efe4f46e-5be5-4d28-8f0c-65506c708737)
+
+The files are only loaded when the application start. If you change them, you'll need to restart the game.
+
+# Translating the images
+
+WIP, this will be explained later.
