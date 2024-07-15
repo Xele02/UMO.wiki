@@ -13,7 +13,7 @@
 * [Ghidra help](ghidra-help)
 
 # Translation
-* [Help to translate the game](Tanslation)
+* [Help to translate the game](Translation)
 
 # How To
 
