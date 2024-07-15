@@ -12,6 +12,9 @@
 * [Files structure](Files-structure)
 * [Ghidra help](ghidra-help)
 
+# Translation
+* [Help to translate the game](Tanslation)
+
 # How To
 
 * [Dump exchange with server](Dump-server-exchange)
