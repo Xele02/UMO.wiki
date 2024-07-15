@@ -27,7 +27,7 @@ Instead of waiting a release to test your translation, you can use the files dir
 * Get the archive from the translation git here : https://github.com/Xele02/UMO-translation/archive/refs/heads/weblate.zip
 * Extract the zip file.
 * On weblate : 
-  * Go in the project/language where you were you have made modification. (ie UMO/Code/StringLiterals/English
+  * Go in the project/language where you have made modification. (ie UMO/Code/StringLiterals/English
   * Select File > Download translation. This will download file .po file.
 
 ![image](https://github.com/user-attachments/assets/c651a5f4-a5c3-4e09-92ac-c5b8047126ce)
