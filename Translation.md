@@ -20,7 +20,7 @@ Texts are separated in multiple sub projects.
 * Database : All those sub projects are the important texts of the game. The name are usually self explaining.
 * Assets : Those are the texts that are directly set in images. There is a screenshot of the original image in-game. Be sure to check it because the japanese source can be wrong. These texts will then be reconverted to image.
 
-## Test of your translation
+## Test your translation
 
 Instead of waiting a release to test your translation, you can use the files directly :
 
