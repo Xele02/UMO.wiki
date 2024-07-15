@@ -1,4 +1,4 @@
-UtaMacross was initially only avaiable in japanese. Since we can modify the game in UMO, a translation is being worked on.
+UtaMacross was initially only available in japanese. Since we can modify the game in UMO, a translation is being worked on.
 
 # How to help translating texts
 
