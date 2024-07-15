@@ -33,7 +33,7 @@ Instead of waiting a release to test your translation, you can use the files dir
 ![image](https://github.com/user-attachments/assets/c651a5f4-a5c3-4e09-92ac-c5b8047126ce)
 
 * Take the downloaded file and move it in the extracted directory, overriding the original corresponding of your language. You'll need to rename it so the name is the same.
-* On PC or on your phone, go into the save directory (check https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html to find the one for your system. The package name is UtaMacross on pc, or com.UtaMacrossOffline.UtaMacrossOffline)
+* On PC or on your phone, go into the save directory (check https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html to find the one for your system. UMO directory name is UtaMacross on pc, or com.UtaMacrossOffline.UtaMacrossOffline)
 * In the directory where you have prefs.json, data, ... , create a directory **Localization** .
 * Copy inside it the directories extracted before : 
 
