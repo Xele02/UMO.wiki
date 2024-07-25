@@ -1,1 +1,36 @@
-.
+This page will be updated with detailed information of some type of strings in the game.
+
+# Adventure texts
+
+Adventure is the dialog mode in the game, where the character are talking with 2d background.
+
+![image](https://github.com/user-attachments/assets/3af75d57-1bf1-47cc-b4a8-6c2e55b49be2)
+
+The name of the character come from the **snsdb_text** list, with the keys (Context) starting with **chara_name_** : [weblate link](https://umo-translate.xele.org/browse/umo/database/snsdb_text/ja/?q=chara_name_&sort_by=-priority%2Cposition&checksum=)
+
+The content of the dialog is in the **adv_text** list : [weblate link](https://umo-translate.xele.org/projects/umo/database/adv_text/) . The format of the string key (Context) is : adv_XXXXXX_YYYY_msg. **XXXXXX** is the dialog id, each text with the same dialog id are in the same dialog. **YYYY** is the sentence id. They are played in order.
+
+To know which character is saying a sentence, you can check in the **explanation** box the name when it has been set.
+![image](https://github.com/user-attachments/assets/c1dec467-63f6-4540-b962-8af33bd22df5)
+
+If not, a list of each sentence/speaker will be made at a later time and added here.
+
+## Size limit
+
+When you save a translation, you can see how it should display in the box ingame in the **Things to check** => **Maximum size of translation** box on the right.
+
+You can use 3 lines. Do not use the auto wrap, but add manually line return. Since the game display text character by character, is you use word wrap, the last word on the line will start to display, then move to the next line when there is no place left, which is not the wanted effect :
+
+If you enter for example : "tmp tmp tmp tmp tmp tmp tmp tmp tmp tmp this is a lonnnng", before the display of the g, the game will display : 
+
+![image](https://github.com/user-attachments/assets/317f77ea-d27e-4c3a-aae1-5fb860f3d0f9)
+
+After displaying the g, the word wrap put the word in the next line : 
+
+![image](https://github.com/user-attachments/assets/89d93293-d175-4f94-a9b5-a79e31d118c3)
+
+So enter for tranlation : 
+"tmp tmp tmp tmp tmp tmp tmp tmp tmp tmp this is a 
+lonnnng"
+
+Which will directly start the word "lonnnng" directly in the next line when the game start to write the l letter.
