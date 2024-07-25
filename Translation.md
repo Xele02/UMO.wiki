@@ -30,6 +30,9 @@ One type of configured check on some string is pixel size check. Those strings w
 
 ![image](https://github.com/user-attachments/assets/64c7039a-95d0-46fe-b9a1-8aae223f7b69)
 
+### Dynamic content
+
+Some string will have some text like that {0}, {1}, ... called variables. Those will be replaced in-game by real values. You need to have the same variables in your translation. Missing one break the game when it will try to display the string. Weblate will display a warning if one is missing.
 
 ## Test your translation
 
