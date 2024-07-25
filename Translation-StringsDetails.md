@@ -29,7 +29,7 @@ After displaying the g, the word wrap put the word in the next line :
 
 ![image](https://github.com/user-attachments/assets/89d93293-d175-4f94-a9b5-a79e31d118c3)
 
-So enter for tranlation : 
+So enter for translation : 
 "tmp tmp tmp tmp tmp tmp tmp tmp tmp tmp this is a 
 lonnnng"
 
