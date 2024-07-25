@@ -21,7 +21,7 @@ When you save a translation, you can see how it should display in the box ingame
 
 You can use 3 lines. Do not use the auto wrap, but add manually line return. Since the game display text character by character, is you use word wrap, the last word on the line will start to display, then move to the next line when there is no place left, which is not the wanted effect :
 
-If you enter for example : "tmp tmp tmp tmp tmp tmp tmp tmp tmp tmp this is a lonnnng", before the display of the g, the game will display : 
+If you enter for example in one line : "tmp tmp tmp tmp tmp tmp tmp tmp tmp tmp this is a lonnnng", before the display of the g, the game will display : 
 
 ![image](https://github.com/user-attachments/assets/317f77ea-d27e-4c3a-aae1-5fb860f3d0f9)
 
@@ -30,7 +30,8 @@ After displaying the g, the word wrap put the word in the next line :
 ![image](https://github.com/user-attachments/assets/89d93293-d175-4f94-a9b5-a79e31d118c3)
 
 So enter for translation : 
-"tmp tmp tmp tmp tmp tmp tmp tmp tmp tmp this is a 
-lonnnng"
+
+    tmp tmp tmp tmp tmp tmp tmp tmp tmp tmp this is a 
+    lonnnng
 
 Which will directly start the word "lonnnng" directly in the next line when the game start to write the l letter.
