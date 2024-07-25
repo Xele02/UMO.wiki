@@ -20,6 +20,17 @@ Texts are separated in multiple sub projects.
 * Database : All those sub projects are the important texts of the game. The name are usually self explaining.
 * Assets : Those are the texts that are directly set in images. There is a screenshot of the original image in-game. Be sure to check it because the japanese source can be wrong. These texts will then be reconverted to image.
 
+## General translation rules
+
+### Max length
+
+Most of the string are used in limited space (button, dialog boxes, ...). 
+
+One type of configured check on some string is pixel size check. Those strings will preview the saved string in the "Things to check" box. You can use it to see how it should render in the game without testing. Be aware that the render is not exact, the box can be a little smaller than the real one in game. For texts which need to use the maximum available space, prefer checking in game and add a comment saying it was checked in game even if weblate set a warning. 
+
+![image](https://github.com/user-attachments/assets/64c7039a-95d0-46fe-b9a1-8aae223f7b69)
+
+
 ## Test your translation
 
 Instead of waiting a release to test your translation, you can use the files directly :
