@@ -36,7 +36,7 @@ Some string will have some text like that {0}, {1}, ... called variables. Those 
 
 ### Specific strings information
 
-Check [this page](Translation/StringsDetails) for detailed information on some specific strings.
+Check [this page](Translation-StringsDetails) for detailed information on some specific strings.
 
 ## Test your translation
 
