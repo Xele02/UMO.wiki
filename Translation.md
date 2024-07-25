@@ -34,6 +34,10 @@ One type of configured check on some string is pixel size check. Those strings w
 
 Some string will have some text like that {0}, {1}, ... called variables. Those will be replaced in-game by real values. You need to have the same variables in your translation. Missing one break the game when it will try to display the string. Weblate will display a warning if one is missing.
 
+### Specific strings information
+
+Check [this page](Translation/StringsDetails) for detailed information on some specific strings.
+
 ## Test your translation
 
 Instead of waiting a release to test your translation, you can use the files directly :
