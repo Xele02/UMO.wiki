@@ -34,4 +34,4 @@ So enter for translation :
     tmp tmp tmp tmp tmp tmp tmp tmp tmp tmp this is a 
     lonnnng
 
-Which will directly start the word "lonnnng" directly in the next line when the game start to write the l letter.
+Which will start the word "lonnnng" directly in the next line when the game start to write the l letter.
