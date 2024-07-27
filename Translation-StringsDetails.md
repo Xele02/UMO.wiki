@@ -35,3 +35,13 @@ So enter for translation :
     lonnnng
 
 Which will start the word "lonnnng" directly in the next line when the game start to write the l letter.
+
+# Tutorial dialogs
+
+Tutorials dialogs are the texts displayed like the adventure dialogs, but for tutorial texts : 
+
+![image](https://github.com/user-attachments/assets/7443f7c7-12d0-4022-ba4d-85af8ce7a2c4)
+
+The characters name use the same **snsdb_text** list than the adventure dialog. The texts are in the **tutominiadvdb_text** list : [weblate link](https://umo-translate.xele.org/projects/umo/database/tutominiadvdb_text/) . The format of the key/context is tuto_miniadv_XXXX_YYYY_msg and works like the adventure context. You can also use up to 3 lines and the size rules are the same than the adventure ones.
+
+
