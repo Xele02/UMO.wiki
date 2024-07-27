@@ -36,7 +36,7 @@ So enter for translation :
 
 Which will start the word "lonnnng" directly in the next line when the game start to write the l letter.
 
-# Tutorial dialogs
+# Tutorials dialogs
 
 Tutorials dialogs are the texts displayed like the adventure dialogs, but for tutorial texts : 
 
@@ -44,4 +44,14 @@ Tutorials dialogs are the texts displayed like the adventure dialogs, but for tu
 
 The characters name use the same **snsdb_text** list than the adventure dialog. The texts are in the **tutominiadvdb_text** list : [weblate link](https://umo-translate.xele.org/projects/umo/database/tutominiadvdb_text/) . The format of the key/context is tuto_miniadv_XXXX_YYYY_msg and works like the adventure context. You can also use up to 3 lines and the size rules are the same than the adventure ones.
 
+# Tutorials panels
 
+The tutorials panels are the widget displayed like that : 
+
+![image](https://github.com/user-attachments/assets/b2f2e1fe-0f64-4885-9a71-cc6a1115d0cc)
+
+Both titles and messages are found in the **[tutoPictDb_text](https://umo-translate.xele.org/projects/umo/database/tutopictdb_text/)** list.
+
+Each popup is made from a title and a message. The title use the format tutopict_XXXX_YYYY_title and the message the format tutopict_XXXX_YYYY_msg. All tutorials in the same XXXX group are displayed with the next button. Each YYYY sort the tutorials. If a title text is empty, the previous one is used.
+
+The titles and messages have the max size check setup. Titles need to be on one line. Messages use the same rules than the tutorials dialogs.
