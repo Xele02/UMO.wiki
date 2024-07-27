@@ -76,3 +76,4 @@ A lot of skills use the same translation. You can copy them in weblate easily : 
 ![image](https://github.com/user-attachments/assets/8b8cf635-1977-4e85-bf8a-4d32db0dbf8a)
 ![image](https://github.com/user-attachments/assets/babe140a-9aa5-4b93-b15a-f9fff25bb9e6)
 
+You can find a list of unique skills texts [here](https://github.com/Xele02/UMO-translation/blob/weblate/skills.txt).
