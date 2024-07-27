@@ -65,6 +65,14 @@ Plate skills are displayed in multiple UI :
 ![image](https://github.com/user-attachments/assets/ad4c6515-cd40-4dd7-ad8a-c1ba0d1df4f5)
 ![image](https://github.com/user-attachments/assets/1cf6bb9b-2981-491d-a555-624df01188b3)
 
+The game has 3 types of plate skills, active, live & center skills. Skills names and descriptions are in the list **master**.
 
+* Active skills : name prefix : [a_nm_](https://umo-translate.xele.org/translate/umo/database/master/ja/?q=a_nm_&sort_by=-priority%2Cposition&checksum=), description prefix : [a_dsc_](https://umo-translate.xele.org/translate/umo/database/master/ja/?q=a_dsc_&sort_by=-priority%2Cposition&checksum=)
+* Live skills : name prefix : [l_nm_](https://umo-translate.xele.org/translate/umo/database/master/ja/?q=l_nm_&sort_by=-priority%2Cposition&checksum=), description prefix : [l_dsc_](https://umo-translate.xele.org/translate/umo/database/master/ja/?q=l_dsc_&sort_by=-priority%2Cposition&checksum=)
+* Center skills : name prefix : [c_nm_](https://umo-translate.xele.org/translate/umo/database/master/ja/?q=c_nm_&sort_by=-priority%2Cposition&checksum=), description prefix : [c_dsc_](https://umo-translate.xele.org/translate/umo/database/master/ja/?q=c_dsc_&sort_by=-priority%2Cposition&checksum=)
 
+A lot of skills use the same translation. You can copy them in weblate easily : change the tabs to **Other occurrences**, then if other same string exist, they will be under the **These strings have differing context, but the same source.**. You can then select one if it's translated, and click on **Apply selected translation to current string** to copy it.
+
+![image](https://github.com/user-attachments/assets/8b8cf635-1977-4e85-bf8a-4d32db0dbf8a)
+![image](https://github.com/user-attachments/assets/babe140a-9aa5-4b93-b15a-f9fff25bb9e6)
 
