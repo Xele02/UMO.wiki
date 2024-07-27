@@ -55,3 +55,16 @@ Both titles and messages are found in the **[tutoPictDb_text](https://umo-transl
 Each popup is made from a title and a message. The title use the format tutopict_XXXX_YYYY_title and the message the format tutopict_XXXX_YYYY_msg. All tutorials in the same XXXX group are displayed with the next button. Each YYYY sort the tutorials. If a title text is empty, the previous one is used.
 
 The titles and messages have the max size check setup. Titles need to be on one line. Messages use the same rules than the tutorials dialogs.
+
+## Plate skills
+
+Plate skills are displayed in multiple UI : 
+
+![image](https://github.com/user-attachments/assets/a9f71371-49e6-4a61-8b9f-2a429fe88ae7)
+![image](https://github.com/user-attachments/assets/eb847650-59d5-4416-a644-c58f2c448315)
+![image](https://github.com/user-attachments/assets/ad4c6515-cd40-4dd7-ad8a-c1ba0d1df4f5)
+![image](https://github.com/user-attachments/assets/1cf6bb9b-2981-491d-a555-624df01188b3)
+
+
+
+
