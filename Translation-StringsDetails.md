@@ -13,7 +13,7 @@ The content of the dialog is in the **adv_text** list : [weblate link](https://u
 To know which character is saying a sentence, you can check in the **explanation** box the name when it has been set.
 ![image](https://github.com/user-attachments/assets/c1dec467-63f6-4540-b962-8af33bd22df5)
 
-If not, a list of each sentence/speaker will be made at a later time and added here.
+If not, you can find a list of the speaker for each id : https://github.com/Xele02/UMO-translation/blob/weblate/adv_speaker_list.txt
 
 ## Size limit
 
