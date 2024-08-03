@@ -56,7 +56,7 @@ Each popup is made from a title and a message. The title use the format tutopict
 
 The titles and messages have the max size check setup. Titles need to be on one line. Messages use the same rules than the tutorials dialogs.
 
-## Plate skills
+# Plate skills
 
 Plate skills are displayed in multiple UI : 
 
@@ -77,3 +77,9 @@ A lot of skills use the same translation. You can copy them in weblate easily : 
 ![image](https://github.com/user-attachments/assets/babe140a-9aa5-4b93-b15a-f9fff25bb9e6)
 
 You can find a list of unique skills texts [here](https://github.com/Xele02/UMO-translation/blob/weblate/skills.txt).
+
+You can test the translation using [this profile](https://github.com/Xele02/UMO-translation/blob/weblate/TestAccounts/CardsSkillsTest/data.json) which have a limited set of cards using all available skills.
+
+## Sizes limit
+
+Skills name have a limit tested in weblate. Center skill have a lower limit because of the display in the popup displaying the 2 center skills. Skills description don't really have a limit, when it's too big, the display is cut and the full text is displayed in a specific popup.
