@@ -38,6 +38,30 @@ Some string will have some text like that {0}, {1}, ... called variables. Those 
 
 Check [this page](Translation-StringsDetails) for detailed information on some specific strings.
 
+### Plural
+
+You can add plural information when a variable is in a string using this format : 
+
+`there is {0}{0:plural:word|words}.`
+
+if the variable {0} is 0 or 1, it will write "there is 0 word", if more "there is X words".
+
+The format is :
+
+`{variable_number:plural:one|other}`
+
+You can use {} to write the variable in the plural part. It is usefull when the number is in the middle of the plural part.
+
+`there is {0:plural:{} word|{} words}`
+
+More info about the syntaxe : https://github.com/axuno/SmartFormat/wiki/v2-Pluralization / https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/Smart/Plural-Formatter.html .
+
+For some language, there is more than the one/other pair. You can check what you need to set on this page : https://www.unicode.org/cldr/cldr-aux/charts/29/supplemental/language_plural_rules.html .
+
+English and french only have to set one|other.
+
+Be aware than the string should be marked in the code to pass through the code to apply the plural. String that are correctly done ine the code have the "use_plural" flag in weblate. If it don't work, it's probably because I didn't change it, so add the flag "require_plural" in weblate so I know I need to update the code.
+
 ## Test your translation
 
 Instead of waiting a release to test your translation, you can use the files directly :
