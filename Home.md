@@ -18,5 +18,5 @@
 # How To
 
 * [Dump exchange with server](Dump-server-exchange)
-* [Install on PC using Unity Editor](Install-on-PC-with-Unity-Editor)
-* [Install on Android](Install-on-android)
+* [Install on PC using Unity Editor](https://umo.xele.org/getting-started/installation/install-pc)
+* [Install on Android](https://umo.xele.org/getting-started/installation/install-android)
