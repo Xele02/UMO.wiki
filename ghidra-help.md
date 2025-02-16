@@ -70,3 +70,10 @@ Important part :
 Sample result : 
 local_28 < iVar15
 
+#ldivmode
+```
+aiVar35 = __aeabi_ldivmod(CONCAT44(iVar31,v3),(longlong)v2);
+iVar7 = SUB164((undefined  [16])aiVar35 >> 0x40,0);
+```
+
+>>40 = div
